@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>科研经历 · 黄永</title>
-  <meta name="description" content="黄永的科研经历：计算光学器件逆向设计、二维材料第一性原理计算、机器学习预测与统计物理数值研究。">
+  <meta name="description" content="黄永的科研经历：莫尔 PBLC 偏振斯格明子、宽带液晶偏振光栅逆向设计、二维材料第一性原理计算、机器学习带边预测与统计物理数值研究，附仿真图与结果图。">
   <meta name="author" content="黄永">
+  <meta name="theme-color" content="#f4f5f7">
   <link rel="icon" href="favicon.svg">
   <link rel="stylesheet" href="css/style.css">
   <script>document.documentElement.classList.add("js");</script>
@@ -13,124 +14,377 @@
 <body>
   <a class="skip-link" href="#main">跳到主要内容</a>
 
-  <header class="site-header">
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
     <nav class="nav container" aria-label="主导航">
-      <a class="brand" href="index.html">黄永</a>
+      <a class="brand" href="index.html">
+        <span class="brand-seal" aria-hidden="true">永</span>
+        <span class="brand-name">黄永</span>
+        <span class="brand-sub">CDUT · APPLIED PHYSICS</span>
+      </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="展开导航">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="nav-links">
         <li><a href="index.html">首页</a></li>
-        <li><a href="certs.html">证书与获奖</a></li>
         <li><a href="research.html" aria-current="page">科研经历</a></li>
         <li><a href="projects.html">项目与作品</a></li>
+        <li><a href="practice.html">社会实践</a></li>
+        <li><a href="certs.html">证书与获奖</a></li>
         <li><a href="contact.html">联系</a></li>
       </ul>
     </nav>
   </header>
 
-  <main id="main">
-    <section class="page-head">
-      <div class="container">
-        <p class="eyebrow" data-reveal>Research</p>
-        <h1 data-reveal data-delay="60">科研经历</h1>
-        <p class="lead" data-reveal data-delay="140">按方向梳理的在研与已完成工作，涵盖计算光学、二维材料计算与统计物理。</p>
-      </div>
+  <main id="main" class="container">
+    <section class="card page-head">
+      <p class="eyebrow" data-reveal>Research</p>
+      <h1 data-reveal data-delay="60">科研经历</h1>
+      <p class="lead" data-reveal data-delay="140">按方向梳理的在研与已完成工作，涵盖计算光学、二维材料计算、机器学习与统计物理。点击任意图片可放大查看。</p>
+      <div class="page-head-rule draw" data-reveal data-delay="200" aria-hidden="true"></div>
     </section>
 
-    <section class="page-body">
-      <div class="container">
-        <ol class="timeline" data-reveal data-delay="200">
-          <li data-reveal>
-            <article class="tl-card">
-              <p class="tl-meta"><span class="tl-badge">在投</span>第一作者 · 2026</p>
-              <h3>宽带多层扭曲液晶偏振光栅的梯度逆向设计</h3>
-              <p class="tl-en">Gradient-based inverse design of broadband multi-layer twisted liquid crystal polarization gratings</p>
-              <p>围绕多层扭曲液晶偏振光栅的宽带衍射效率问题，提出基于梯度的逆向设计方法，完成器件建模、参数优化与实验验证。论文已投稿至 Optica 旗下期刊，审稿中。</p>
-              <ul class="tags tags-sm">
-                <li>计算光学</li>
-                <li>液晶器件</li>
-                <li>逆向设计</li>
-              </ul>
+    <section class="card">
+      <div class="research-layout">
+        <aside class="research-aside" data-reveal data-delay="240">
+          <p class="aside-label">研究方向</p>
+          <nav class="research-nav" id="research-nav" aria-label="研究方向索引">
+            <a href="#optics">计算光学<span>03</span></a>
+            <a href="#materials">二维材料<span>02</span></a>
+            <a href="#ml">机器学习<span>01</span></a>
+            <a href="#statphys">统计物理<span>01</span></a>
+          </nav>
+          <p class="aside-note">在投论文仅公开题目、摘要与状态，全文与原始数据不对外发布。页面图片均为本人仿真 / 计算结果图。</p>
+        </aside>
+
+        <div class="research-main">
+          <section class="research-group" id="optics" data-reveal data-delay="280">
+            <div class="group-head">
+              <span class="mono">A</span>
+              <h2>计算光学</h2>
+              <span class="group-count">3 项</span>
+            </div>
+
+            <article class="research-entry">
+              <span class="entry-index">01</span>
+              <div>
+                <div class="entry-top">
+                  <span class="status" data-tone="magenta">在研</span>
+                  <span class="entry-role">第一作者 · 2026</span>
+                </div>
+                <h3 class="item-title">莫尔 PBLC 双层扭转产生偏振斯格明子</h3>
+                <p class="entry-en">Polarization skyrmions from moiré twisted Pancharatnam–Berry liquid crystal bilayers</p>
+                <p class="entry-text">两片 48 μm 三角周期、1.08 μm 像素的 PB 相位液晶（E7，532 nm 圆偏振入射）通过相对扭转与层间传播选择亮区偏振拓扑。无 q 波片时，1° 扭角在 1.20 / 1.50 mm 毫米近场给出 22 个跨网格匹配的单位拓扑荷（19 正、3 负），代表核心 Q≈+0.991；加入 q=1/2 波片后，傅里叶面 20° 出现 1 个中央单位荷、60° 出现 5 个（Q≈+0.990），并核验了 q 板机械旋转下的 Néel/Bloch 型切换。已完成的对照包括仅 q 波片、单层 PBLC 与标量衍射复制参考，用以区分偏振通道重构与平移副本。全部数值为所设模型内的仿真预测，实验验证按投稿优先级推进。</p>
+                <div class="entry-figs">
+                  <button class="pub-cover-wrap" type="button" data-lightbox data-group="moire"
+                    data-full="assets/research/moire-nearfield.webp"
+                    data-caption="无 q 波片双层 ¼ 波 PBLC，1° 扭角：1.20 / 1.50 mm 近场全局 Stokes 与闭合核心（仿真）"
+                    aria-label="放大查看：近场斯格明子 Stokes 图">
+                    <img class="pub-cover" src="assets/research/moire-nearfield.webp" alt="双层 PBLC 近场 Stokes 拓扑荷与闭合核心" loading="lazy" decoding="async">
+                  </button>
+                  <div class="fig-strip">
+                    <button class="fig" type="button" data-lightbox data-group="moire"
+                      data-full="assets/research/moire-fourier.webp"
+                      data-caption="加 q 波片双层：20° 与 60° 傅里叶面逐斑拓扑荷复核（仿真）"
+                      aria-label="放大查看：傅里叶面逐斑复核">
+                      <img src="assets/research/moire-fourier.webp" alt="傅里叶面 20 度与 60 度逐斑拓扑荷复核" loading="lazy" decoding="async">
+                      <span class="fig-cap">傅里叶面逐斑复核</span>
+                    </button>
+                    <button class="fig" type="button" data-lightbox data-group="moire"
+                      data-full="assets/research/moire-director.webp"
+                      data-caption="单层三角周期 E7 PBLC 光轴指向矢分布（12 μm 晶格常数）"
+                      aria-label="放大查看：光轴指向矢分布">
+                      <img src="assets/research/moire-director.webp" alt="三角周期 PBLC 光轴指向矢分布" loading="lazy" decoding="async">
+                      <span class="fig-cap">光轴指向矢</span>
+                    </button>
+                    <button class="fig" type="button" data-lightbox data-group="moire"
+                      data-full="assets/research/moire-twist.webp"
+                      data-caption="准静态相对旋转：固定核心拓扑荷与莫尔端口输入功率随扭角变化（接触模型）"
+                      aria-label="放大查看：扭角响应曲线">
+                      <img src="assets/research/moire-twist.webp" alt="拓扑荷与端口功率随扭角变化曲线" loading="lazy" decoding="async">
+                      <span class="fig-cap">扭角响应</span>
+                    </button>
+                    <button class="fig" type="button" data-lightbox data-group="moire"
+                      data-full="assets/research/moire-count.webp"
+                      data-caption="傅里叶面斯格明子数目随整周扭角的变化（加 q 波片双层）"
+                      aria-label="放大查看：单位荷数目随扭角变化">
+                      <img src="assets/research/moire-count.webp" alt="单位荷数目随扭角变化" loading="lazy" decoding="async">
+                      <span class="fig-cap">荷数随扭角</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="tag-row">
+                  <span class="tag">拓扑光子学</span>
+                  <span class="tag">几何相位</span>
+                  <span class="tag">莫尔超胞</span>
+                  <span class="tag">Stokes 拓扑荷</span>
+                </div>
+              </div>
             </article>
-          </li>
-          <li data-reveal>
-            <article class="tl-card">
-              <p class="tl-meta"><span class="tl-badge">立项</span>项目负责人 · 2026</p>
-              <h3>基于几何相位液晶偏振器件的高效光场调控及成像</h3>
-              <p>主持省级大学生创新训练计划项目，同时立项为成都理工大学 2026 年度大学生课外科技项目。研究几何相位液晶器件对光场偏振态与波前的调控规律，并探索其在成像系统中的应用。</p>
-              <ul class="tags tags-sm">
-                <li>几何相位</li>
-                <li>偏振调控</li>
-                <li>成像</li>
-              </ul>
+
+            <article class="research-entry">
+              <span class="entry-index">02</span>
+              <div>
+                <div class="entry-top">
+                  <span class="status" data-tone="indigo">在投</span>
+                  <span class="entry-role">第一作者 · 2026</span>
+                </div>
+                <h3 class="item-title">宽带多层扭曲液晶偏振光栅的梯度逆向设计</h3>
+                <p class="entry-en">Gradient-based inverse design of broadband multi-layer twisted liquid crystal polarization gratings</p>
+                <p class="entry-text">围绕多层扭曲液晶偏振光栅的宽带衍射效率问题，提出基于梯度的逆向设计方法，同时优化各层厚度与光轴分布，完成器件建模、参数优化与实验验证。论文已投稿至 Optica 旗下期刊，审稿中。</p>
+                <div class="entry-figs">
+                  <button class="pub-cover-wrap" type="button" data-lightbox data-group="lcpg"
+                    data-full="assets/research/lcpg-heatmaps.webp"
+                    data-caption="多层扭曲 LCPG：宽带衍射效率随结构参数的热图（仿真）"
+                    aria-label="放大查看：效率参数热图">
+                    <img class="pub-cover" src="assets/research/lcpg-heatmaps.webp" alt="液晶偏振光栅宽带效率热图" loading="lazy" decoding="async">
+                  </button>
+                  <div class="fig-strip">
+                    <button class="fig" type="button" data-lightbox data-group="lcpg"
+                      data-full="assets/research/lcpg-truecolor.webp"
+                      data-caption="逆向设计器件的真彩色左旋圆偏振衍射响应与效率谱（仿真）"
+                      aria-label="放大查看：真彩色衍射响应">
+                      <img src="assets/research/lcpg-truecolor.webp" alt="器件真彩色衍射响应与效率谱" loading="lazy" decoding="async">
+                      <span class="fig-cap">真彩色衍射响应</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="tag-row">
+                  <span class="tag">计算光学</span>
+                  <span class="tag">液晶器件</span>
+                  <span class="tag">逆向设计</span>
+                </div>
+                <div class="mini-links">
+                  <a class="mini-link" href="projects.html#tecwiz">TechWiz 结果后处理脚本</a>
+                </div>
+              </div>
             </article>
-          </li>
-          <li data-reveal>
-            <article class="tl-card">
-              <p class="tl-meta"><span class="tl-badge">稿件</span>第一作者 · 与四川大学合作</p>
-              <h3>少层 Zn<sub>2</sub>VN<sub>3</sub> 的层数与堆垛效应研究</h3>
-              <p class="tl-en">Effects of Layer Number and Stacking Registry on Few-Layer Zn<sub>2</sub>VN<sub>3</sub></p>
-              <p>使用密度泛函理论系统研究二维三元氮化物 Zn<sub>2</sub>VN<sub>3</sub> 的八种多型（单层、AA 与 AB 双层、AAA/AAB/ABA/ABB/ABC 三层），评估其能量、动力学与力学稳定性，并表征电子结构、层分辨带边态、界面电荷重分布、功函数、面内光学吸收与各向异性弹性。稿件已按 The Journal of Physical Chemistry Letters 格式整理。</p>
-              <ul class="tags tags-sm">
-                <li>VASP</li>
-                <li>密度泛函理论</li>
-                <li>HSE06</li>
-                <li>声子谱</li>
-                <li>光学性质</li>
-              </ul>
+
+            <article class="research-entry">
+              <span class="entry-index">03</span>
+              <div>
+                <div class="entry-top">
+                  <span class="status" data-tone="seal">立项</span>
+                  <span class="entry-role">项目负责人 · 2026</span>
+                </div>
+                <h3 class="item-title">基于几何相位液晶偏振器件的高效光场调控及成像</h3>
+                <p class="entry-text">主持省级大学生创新训练计划项目，同时立项为成都理工大学 2026 年度大学生课外科技项目。研究几何相位液晶器件对光场偏振态与波前的调控规律，搭建复合偏振光栅曝光光路，并探索其在成像系统中的应用。</p>
+                <div class="entry-figs">
+                  <button class="pub-cover-wrap" type="button" data-lightbox data-group="setup"
+                    data-full="assets/research/setup-3d.webp"
+                    data-caption="复合偏振光栅曝光光路三维示意（本人绘制）"
+                    aria-label="放大查看：曝光光路三维示意">
+                    <img class="pub-cover" src="assets/research/setup-3d.webp" alt="复合偏振光栅曝光光路三维渲染" loading="lazy" decoding="async">
+                  </button>
+                  <div class="fig-strip">
+                    <span class="muted">光路建模与器件排布示意；实验进展随项目推进更新。</span>
+                  </div>
+                </div>
+                <div class="tag-row">
+                  <span class="tag">几何相位</span>
+                  <span class="tag">偏振调控</span>
+                  <span class="tag">成像</span>
+                </div>
+              </div>
             </article>
-          </li>
-          <li data-reveal>
-            <article class="tl-card">
-              <p class="tl-meta"><span class="tl-badge">建模</span>独立完成</p>
-              <h3>二维材料结构建模与对称性分析</h3>
-              <p>编写共格扭转双层生成脚本，按公度扭转角公式构造 SiC<sub>7</sub> 扭转双层超胞，并以弛豫后的 AA 双层为种子绕 Si 位点旋转、保持 Si–Si 柱对齐；完成 g-SiC<sub>2</sub> 的 AA、AB 与 Bernal 堆垛建模，以及 Zn<sub>2</sub>VN<sub>3</sub>、ZnNV 等体系的对称性分析。</p>
-              <ul class="tags tags-sm">
-                <li>结构建模</li>
-                <li>扭转堆垛</li>
-                <li>对称性分析</li>
-                <li>Python</li>
-              </ul>
+          </section>
+
+          <section class="research-group" id="materials" data-reveal>
+            <div class="group-head">
+              <span class="mono">B</span>
+              <h2>二维材料计算</h2>
+              <span class="group-count">2 项</span>
+            </div>
+
+            <article class="research-entry">
+              <span class="entry-index">04</span>
+              <div>
+                <div class="entry-top">
+                  <span class="status" data-tone="amber">稿件</span>
+                  <span class="entry-role">第一作者 · 与四川大学合作</span>
+                </div>
+                <h3 class="item-title">少层 Zn<sub>2</sub>VN<sub>3</sub> 的层数与堆垛效应研究</h3>
+                <p class="entry-en">Effects of Layer Number and Stacking Registry on Few-Layer Zn<sub>2</sub>VN<sub>3</sub></p>
+                <p class="entry-text">使用密度泛函理论系统研究二维三元氮化物 Zn<sub>2</sub>VN<sub>3</sub> 的八种多型（单层、AA 与 AB 双层、AAA/AAB/ABA/ABB/ABC 三层），评估其能量、动力学与力学稳定性，并表征电子结构、层分辨带边态、界面电荷重分布、功函数、面内光学吸收与各向异性弹性。稿件已按 The Journal of Physical Chemistry Letters 格式整理。</p>
+                <div class="entry-figs">
+                  <button class="pub-cover-wrap" type="button" data-lightbox data-group="z2vn3"
+                    data-full="assets/research/z2vn3-elf.webp"
+                    data-caption="Zn₂VN₃：AA 与 AB 双层电子局域函数（ELF）对比"
+                    aria-label="放大查看：电子局域函数对比">
+                    <img class="pub-cover" src="assets/research/z2vn3-elf.webp" alt="AA 与 AB 双层电子局域函数" loading="lazy" decoding="async">
+                  </button>
+                  <div class="fig-strip">
+                    <button class="fig" type="button" data-lightbox data-group="z2vn3"
+                      data-full="assets/research/z2vn3-stacking.webp"
+                      data-caption="Zn₂VN₃ ABC 三层堆垛结构（球棍模型）"
+                      aria-label="放大查看：ABC 三层堆垛结构">
+                      <img src="assets/research/z2vn3-stacking.webp" alt="ABC 三层堆垛球棍模型" loading="lazy" decoding="async">
+                      <span class="fig-cap">ABC 三层堆垛</span>
+                    </button>
+                    <button class="fig" type="button" data-lightbox data-group="z2vn3"
+                      data-full="assets/research/z2vn3-elastic.webp"
+                      data-caption="八种多型的面内弹性各向异性：杨氏模量、剪切模量与泊松比极图"
+                      aria-label="放大查看：面内弹性各向异性">
+                      <img src="assets/research/z2vn3-elastic.webp" alt="面内弹性各向异性极图" loading="lazy" decoding="async">
+                      <span class="fig-cap">面内弹性各向异性</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="tag-row">
+                  <span class="tag">VASP</span>
+                  <span class="tag">密度泛函理论</span>
+                  <span class="tag">HSE06</span>
+                  <span class="tag">声子谱</span>
+                  <span class="tag">光学性质</span>
+                </div>
+              </div>
             </article>
-          </li>
-          <li data-reveal>
-            <article class="tl-card">
-              <p class="tl-meta"><span class="tl-badge">探索</span>方法研究 · 2026</p>
-              <h3>二维材料带边的机器学习预测</h3>
-              <p>整理 C2DB 中三千余条 PBE 与 HSE06 配对数据（含真空参考的价带顶与导带底），搭建残差多层感知机与组成 Transformer 等基线模型，探索以低成本 PBE 结果预测 HSE06 带隙与带边，从而减少高成本杂化泛函计算量。目前处于方法探索阶段，尚未形成可发表的最终模型。</p>
-              <ul class="tags tags-sm">
-                <li>Δ-learning</li>
-                <li>C2DB</li>
-                <li>PyTorch</li>
-                <li>scikit-learn</li>
-              </ul>
+
+            <article class="research-entry">
+              <span class="entry-index">05</span>
+              <div>
+                <div class="entry-top">
+                  <span class="status" data-tone="indigo">建模</span>
+                  <span class="entry-role">独立完成</span>
+                </div>
+                <h3 class="item-title">二维材料结构建模与对称性分析</h3>
+                <p class="entry-text">编写共格扭转双层生成脚本，按公度扭转角公式构造 SiC<sub>7</sub> 扭转双层超胞（21.79°、32.20°、38.21°、60.00°），并以弛豫后的 AA 双层为种子绕 Si 位点旋转、保持 Si–Si 柱对齐；完成 g-SiC<sub>2</sub> 的 AA、AB 与 Bernal 堆垛建模，以及 Zn<sub>2</sub>VN<sub>3</sub>、ZnNV 等体系的对称性分析。</p>
+                <div class="tag-row">
+                  <span class="tag">结构建模</span>
+                  <span class="tag">扭转堆垛</span>
+                  <span class="tag">对称性分析</span>
+                  <span class="tag">Python</span>
+                </div>
+              </div>
             </article>
-          </li>
-          <li data-reveal>
-            <article class="tl-card">
-              <p class="tl-meta"><span class="tl-badge">开源</span>数值研究 · 2026</p>
-              <h3>时间关联弹道沉积</h3>
-              <p class="tl-en">Temporally correlated ballistic deposition</p>
-              <p>研究时间关联噪声下的弹道沉积生长模型，完成严格二元两时统计匹配、协方差扰动以及时长、周期与模态控制等数值实验，配套 85 项测试与 SHA-256 校验清单。数值数据与复现代码已在 GitHub 发布。</p>
-              <ul class="tags tags-sm">
-                <li>统计物理</li>
-                <li>数值模拟</li>
-                <li>可复现研究</li>
-              </ul>
+          </section>
+
+          <section class="research-group" id="ml" data-reveal>
+            <div class="group-head">
+              <span class="mono">C</span>
+              <h2>机器学习</h2>
+              <span class="group-count">1 项</span>
+            </div>
+
+            <article class="research-entry">
+              <span class="entry-index">06</span>
+              <div>
+                <div class="entry-top">
+                  <span class="status" data-tone="amber">探索</span>
+                  <span class="entry-role">方法研究 · 2026</span>
+                </div>
+                <h3 class="item-title">二维材料带边的机器学习预测</h3>
+                <p class="entry-text">整理 C2DB 中三千余条 PBE 与 HSE06 配对数据（含真空参考的价带顶与导带底），搭建残差多层感知机与组成 Transformer 等基线模型，探索以低成本 PBE 结果预测 HSE06 带隙与带边，从而减少高成本杂化泛函计算量。目前处于方法探索阶段，尚未形成可发表的最终模型。</p>
+                <div class="entry-figs">
+                  <button class="pub-cover-wrap" type="button" data-lightbox data-group="ml"
+                    data-full="assets/research/ml-scatter.webp"
+                    data-caption="C2DB 2827 条结构：PBE 与 HSE06 带隙配对散点与线性拟合"
+                    aria-label="放大查看：PBE 与 HSE06 带隙散点">
+                    <img class="pub-cover" src="assets/research/ml-scatter.webp" alt="PBE 与 HSE06 带隙配对散点图" loading="lazy" decoding="async">
+                  </button>
+                  <div class="fig-strip">
+                    <button class="fig" type="button" data-lightbox data-group="ml"
+                      data-full="assets/research/ml-curve.webp"
+                      data-caption="组成 Transformer 训练 / 验证曲线（基线模型，探索阶段）"
+                      aria-label="放大查看：训练曲线">
+                      <img src="assets/research/ml-curve.webp" alt="组成 Transformer 训练与验证曲线" loading="lazy" decoding="async">
+                      <span class="fig-cap">基线训练曲线</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="tag-row">
+                  <span class="tag">Δ-learning</span>
+                  <span class="tag">C2DB</span>
+                  <span class="tag">PyTorch</span>
+                  <span class="tag">scikit-learn</span>
+                </div>
+              </div>
             </article>
-          </li>
-        </ol>
+          </section>
+
+          <section class="research-group" id="statphys" data-reveal>
+            <div class="group-head">
+              <span class="mono">D</span>
+              <h2>统计物理</h2>
+              <span class="group-count">1 项</span>
+            </div>
+
+            <article class="research-entry">
+              <span class="entry-index">07</span>
+              <div>
+                <div class="entry-top">
+                  <span class="status" data-tone="jade">开源</span>
+                  <span class="entry-role">数值研究 · 2026</span>
+                </div>
+                <h3 class="item-title">时间关联弹道沉积</h3>
+                <p class="entry-en">Temporally correlated ballistic deposition</p>
+                <p class="entry-text">研究时间关联噪声下的弹道沉积生长模型，完成严格二元两时统计匹配、协方差扰动以及时长、周期与模态控制等数值实验，配套 85 项测试与 SHA-256 校验清单。数值数据与复现代码已在 GitHub 发布。</p>
+                <div class="entry-figs">
+                  <button class="pub-cover-wrap" type="button" data-lightbox data-group="bd"
+                    data-full="assets/research/bd-morphology.webp"
+                    data-caption="不同时间关联强度下的沉积表面形貌（数值模拟）"
+                    aria-label="放大查看：沉积表面形貌">
+                    <img class="pub-cover" src="assets/research/bd-morphology.webp" alt="时间关联弹道沉积表面形貌" loading="lazy" decoding="async">
+                  </button>
+                  <div class="fig-strip">
+                    <button class="fig" type="button" data-lightbox data-group="bd"
+                      data-full="assets/research/bd-structure.webp"
+                      data-caption="生长指数与结构因子标度：连续 / 二元两时噪声对照"
+                      aria-label="放大查看：标度与结构因子">
+                      <img src="assets/research/bd-structure.webp" alt="生长指数与结构因子标度图" loading="lazy" decoding="async">
+                      <span class="fig-cap">标度与结构因子</span>
+                    </button>
+                    <button class="fig" type="button" data-lightbox data-group="bd"
+                      data-full="assets/research/bd-noise.webp"
+                      data-caption="噪声统计核验：关联函数、时序与二值化对照"
+                      aria-label="放大查看：噪声统计核验">
+                      <img src="assets/research/bd-noise.webp" alt="噪声统计核验图" loading="lazy" decoding="async">
+                      <span class="fig-cap">噪声统计核验</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="tag-row">
+                  <span class="tag">统计物理</span>
+                  <span class="tag">数值模拟</span>
+                  <span class="tag">可复现研究</span>
+                </div>
+                <div class="mini-links">
+                  <a class="mini-link" href="https://github.com/HuangYong2006" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+              </div>
+            </article>
+          </section>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <p>© <span id="year">2026</span> 黄永 · 个人主页</p>
-      <p class="footer-note">本站为纯静态页面，不收集任何访问数据。</p>
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> 黄永 · 成都理工大学物理学院</p>
+      <p class="footer-note">纯静态页面 · 不收集任何访问数据</p>
+      <button class="to-top" type="button" id="to-top">回到顶部<span class="arw" aria-hidden="true">↑</span></button>
     </div>
   </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片大图" hidden>
+    <button class="lightbox-close" type="button" aria-label="关闭">&times;</button>
+    <button class="lightbox-nav lightbox-prev" type="button" aria-label="上一张">&#8249;</button>
+    <figure class="lightbox-figure">
+      <div class="lightbox-stage">
+        <img id="lightbox-img" alt="">
+      </div>
+      <figcaption>
+        <span class="lightbox-bar">
+          <span class="lightbox-counter" id="lightbox-counter"></span>
+          <span id="lightbox-caption"></span>
+        </span>
+        <span class="lightbox-hint">← → 切换 · Esc 关闭</span>
+      </figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" type="button" aria-label="下一张">&#8250;</button>
+  </div>
 
   <script src="js/main.js"></script>
 </body>

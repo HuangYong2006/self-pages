@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>黄永 · 个人主页</title>
-  <meta name="description" content="黄永，成都理工大学物理学院应用物理学本科生。科研方向为几何相位液晶偏振器件与计算光学，并开展二维材料第一性原理计算与机器学习辅助的材料性质预测。">
+  <meta name="description" content="黄永，成都理工大学物理学院应用物理学本科生。科研方向为几何相位液晶偏振器件与计算光学（莫尔 PBLC 偏振斯格明子、宽带液晶偏振光栅逆向设计），并开展二维材料第一性原理计算与机器学习辅助的材料性质预测。">
   <meta name="author" content="黄永">
+  <meta name="theme-color" content="#f4f5f7">
   <link rel="icon" href="favicon.svg">
   <link rel="stylesheet" href="css/style.css">
   <script>document.documentElement.classList.add("js");</script>
@@ -13,129 +14,437 @@
 <body>
   <a class="skip-link" href="#main">跳到主要内容</a>
 
-  <div class="intro" aria-hidden="true"><span class="intro-mark">黄永</span></div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
 
-  <header class="site-header">
+  <header class="site-header" id="site-header">
     <nav class="nav container" aria-label="主导航">
-      <a class="brand" href="index.html">黄永</a>
+      <a class="brand" href="index.html">
+        <span class="brand-seal" aria-hidden="true">永</span>
+        <span class="brand-name">黄永</span>
+        <span class="brand-sub">CDUT · APPLIED PHYSICS</span>
+      </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="展开导航">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="nav-links">
         <li><a href="index.html" aria-current="page">首页</a></li>
-        <li><a href="certs.html">证书与获奖</a></li>
         <li><a href="research.html">科研经历</a></li>
         <li><a href="projects.html">项目与作品</a></li>
+        <li><a href="practice.html">社会实践</a></li>
+        <li><a href="certs.html">证书与获奖</a></li>
         <li><a href="contact.html">联系</a></li>
       </ul>
     </nav>
   </header>
 
-  <main id="main">
-    <section class="hero">
-      <div class="container hero-inner">
-        <img class="avatar" src="assets/avatar.jpg" width="132" height="132" alt="黄永的证件照" data-reveal data-delay="420">
-        <h1 data-reveal data-delay="520">黄永</h1>
-        <p class="hero-sub" data-reveal data-delay="600">成都理工大学 · 物理学院 · 应用物理学 2024 级</p>
-        <p class="hero-lead" data-reveal data-delay="680">本科阶段聚焦几何相位液晶偏振器件与计算光学，并开展二维材料第一性原理计算与机器学习辅助的材料性质预测。</p>
-        <ul class="tags" data-reveal data-delay="760">
+  <main id="main" class="container">
+    <section class="card hero" aria-label="简介">
+      <div>
+        <h1 data-reveal data-delay="60">黄永</h1>
+        <div class="hero-rule draw" data-reveal data-delay="140" aria-hidden="true"></div>
+        <p class="identity" data-reveal data-delay="180">
+          成都理工大学 · 物理学院<br>
+          应用物理学 · 2024 级本科（大三）
+        </p>
+        <p class="about-line" data-reveal data-delay="240">
+          本科阶段聚焦几何相位液晶偏振器件与计算光学：莫尔 PBLC 双层扭转产生偏振斯格明子、宽带多层扭曲液晶偏振光栅的梯度逆向设计；同时开展二维材料第一性原理计算与机器学习辅助带边预测，并完成统计物理数值研究、Android 应用与乡村科普实践。
+        </p>
+        <div class="links" data-reveal data-delay="300">
+          <a class="pill-link solid" href="mailto:huangyong@stu.cdut.edu.cn">Email</a>
+          <a class="pill-link" href="https://github.com/HuangYong2006" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="pill-link" href="#research">科研经历</a>
+          <a class="pill-link" href="#projects">项目与作品</a>
+          <a class="pill-link" href="#practice">社会实践</a>
+          <a class="pill-link" href="certs.html">证书与获奖</a>
+        </div>
+        <ul class="facts" data-reveal data-delay="360">
           <li>中共预备党员</li>
-          <li>专业前列</li>
+          <li>综合考评专业前列</li>
           <li>班长</li>
           <li>辅导员助理</li>
           <li>学生会执行主席</li>
         </ul>
-        <div class="hero-actions" data-reveal data-delay="840">
-          <a class="btn btn-primary" href="certs.html">查看证书与获奖</a>
-          <a class="btn btn-ghost" href="research.html">科研经历</a>
+      </div>
+
+      <figure class="hero-photo-wrap" data-reveal data-delay="220">
+        <img class="hero-photo" src="assets/avatar.jpg" width="400" height="400" alt="黄永的证件照">
+        <figcaption class="hero-photo-cap">HUANG YONG · CDUT</figcaption>
+      </figure>
+
+      <div class="stats" data-reveal data-delay="420">
+        <div class="stat">
+          <span class="stat-num" data-stat="certs">14</span>
+          <span class="stat-label">证书与获奖</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">07</span>
+          <span class="stat-label">科研条目</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">05</span>
+          <span class="stat-label">项目作品</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">02</span>
+          <span class="stat-label">社会实践</span>
         </div>
       </div>
     </section>
 
-    <section class="section" id="about">
-      <div class="container">
-        <h2 class="section-title" data-reveal>关于我</h2>
-        <div class="about-grid">
-          <article class="card" data-reveal data-delay="60">
-            <h3>基本信息</h3>
-            <dl class="info-list">
-              <div><dt>学校</dt><dd>成都理工大学</dd></div>
-              <div><dt>学院</dt><dd>物理学院</dd></div>
-              <div><dt>专业</dt><dd>应用物理学（2024 级本科）</dd></div>
-              <div><dt>政治面貌</dt><dd>中共预备党员</dd></div>
-              <div><dt>籍贯</dt><dd>四川宜宾</dd></div>
-              <div><dt>邮箱</dt><dd><a href="mailto:huangyong@stu.cdut.edu.cn">huangyong@stu.cdut.edu.cn</a></dd></div>
-            </dl>
-          </article>
+    <section class="card" id="research">
+      <div class="sec-head" data-reveal>
+        <div>
+          <span class="sec-kicker">Selected Research</span>
+          <h2>科研经历</h2>
+        </div>
+        <a class="sec-more" href="research.html">全部 7 项 <span class="arw" aria-hidden="true">→</span></a>
+      </div>
 
-          <article class="card" data-reveal data-delay="140">
-            <h3>学生工作</h3>
-            <ul class="plain-list">
-              <li>2024 级应用物理学 3 班 班长</li>
-              <li>物理学院辅导员助理</li>
-              <li>物理学院学生会执行主席</li>
-              <li>应用物理学党支部支委</li>
-              <li>成都理工大学第十七届学生代表大会委员会委员</li>
-            </ul>
-          </article>
+      <article class="pub-card" data-reveal data-delay="60">
+        <button class="pub-cover-wrap" type="button" data-lightbox data-group="home"
+          data-full="assets/research/moire-nearfield.webp"
+          data-caption="无 q 波片双层 ¼ 波 PBLC，1° 扭角：1.20 / 1.50 mm 近场全局 Stokes 与闭合核心（仿真）"
+          aria-label="放大查看：莫尔 PBLC 近场斯格明子 Stokes 图">
+          <img class="pub-cover" src="assets/research/moire-nearfield.webp" alt="莫尔 PBLC 双层近场 Stokes 拓扑荷图" loading="lazy" decoding="async">
+        </button>
+        <div>
+          <div class="entry-top">
+            <span class="status" data-tone="magenta">在研</span>
+            <span class="entry-role">第一作者 · 2026</span>
+          </div>
+          <h3 class="item-title">莫尔 PBLC 双层扭转产生偏振斯格明子</h3>
+          <p class="entry-en">Polarization skyrmions from moiré twisted PBLC bilayers</p>
+          <p class="highlight"><span class="highlight-label">Highlight:</span> 两片 48 μm 三角周期 PB 液晶仅靠 1° 相对扭转，即在毫米近场产生 22 个跨网格匹配的正负单位拓扑荷；加入 q 波片后，傅里叶面离轴亮斑的荷数随扭角重构。</p>
+          <p class="muted">仿真与机制核验完成 · 投稿准备中（目标 Laser &amp; Photonics Reviews）</p>
+          <div class="mini-links">
+            <a class="mini-link" href="research.html#optics">详情与图集</a>
+          </div>
+          <div class="tag-row">
+            <span class="tag">拓扑光子学</span>
+            <span class="tag">几何相位</span>
+            <span class="tag">莫尔超胞</span>
+          </div>
+        </div>
+      </article>
 
-          <article class="card" data-reveal data-delay="220">
-            <h3>学业与方向</h3>
-            <ul class="plain-list">
-              <li>综合考评与学业成绩均位于专业前列</li>
-              <li>光学方向：几何相位液晶偏振器件、光场调控与计算成像</li>
-              <li>材料方向：二维材料第一性原理计算、层数与堆垛效应、机器学习辅助带隙预测</li>
-              <li>工程方向：Python 科学计算、Android 客户端开发</li>
-              <li>竞赛方向：程序设计、数学建模、物理实验</li>
-            </ul>
-          </article>
+      <article class="pub-card" data-reveal data-delay="120">
+        <button class="pub-cover-wrap" type="button" data-lightbox data-group="home"
+          data-full="assets/research/lcpg-heatmaps.webp"
+          data-caption="多层扭曲液晶偏振光栅：宽带衍射效率参数热图（仿真）"
+          aria-label="放大查看：液晶偏振光栅效率热图">
+          <img class="pub-cover" src="assets/research/lcpg-heatmaps.webp" alt="液晶偏振光栅宽带效率热图" loading="lazy" decoding="async">
+        </button>
+        <div>
+          <div class="entry-top">
+            <span class="status" data-tone="indigo">在投</span>
+            <span class="entry-role">第一作者 · 2026</span>
+          </div>
+          <h3 class="item-title">宽带多层扭曲液晶偏振光栅的梯度逆向设计</h3>
+          <p class="entry-en">Gradient-based inverse design of broadband multi-layer twisted LCPGs</p>
+          <p class="highlight"><span class="highlight-label">Highlight:</span> 以梯度逆向设计同时优化多层扭曲结构的厚度与光轴分布，把宽带衍射效率推进到器件可用区间，并完成实验验证。</p>
+          <p class="muted">Optica 旗下期刊 · 审稿中</p>
+          <div class="mini-links">
+            <a class="mini-link" href="research.html#optics">详情与图集</a>
+          </div>
+          <div class="tag-row">
+            <span class="tag">计算光学</span>
+            <span class="tag">逆向设计</span>
+            <span class="tag">液晶器件</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub-card" data-reveal data-delay="180">
+        <button class="pub-cover-wrap" type="button" data-lightbox data-group="home"
+          data-full="assets/research/z2vn3-elf.webp"
+          data-caption="少层 Zn₂VN₃：AA 与 AB 双层的电子局域函数（ELF）对比"
+          aria-label="放大查看：Zn2VN3 电子局域函数图">
+          <img class="pub-cover" src="assets/research/z2vn3-elf.webp" alt="Zn2VN3 双层电子局域函数图" loading="lazy" decoding="async">
+        </button>
+        <div>
+          <div class="entry-top">
+            <span class="status" data-tone="amber">稿件</span>
+            <span class="entry-role">第一作者 · 与四川大学合作</span>
+          </div>
+          <h3 class="item-title">少层 Zn<sub>2</sub>VN<sub>3</sub> 的层数与堆垛效应研究</h3>
+          <p class="entry-en">Layer number and stacking registry effects in few-layer Zn<sub>2</sub>VN<sub>3</sub></p>
+          <p class="highlight"><span class="highlight-label">Highlight:</span> 用 DFT 系统评估八种多型的能量、动力学与力学稳定性，表征层分辨带边态、界面电荷重分布与面内光学各向异性。</p>
+          <p class="muted">稿件已按 The Journal of Physical Chemistry Letters 格式整理</p>
+          <div class="mini-links">
+            <a class="mini-link" href="research.html#materials">详情与图集</a>
+          </div>
+          <div class="tag-row">
+            <span class="tag">VASP</span>
+            <span class="tag">密度泛函理论</span>
+            <span class="tag">二维材料</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="card" id="projects">
+      <div class="sec-head" data-reveal>
+        <div>
+          <span class="sec-kicker">Projects</span>
+          <h2>项目与作品</h2>
+        </div>
+        <a class="sec-more" href="projects.html">全部作品 <span class="arw" aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card" data-reveal data-delay="60">
+          <div>
+            <div class="project-head">
+              <img class="project-icon" src="assets/projects/schedule-icon.webp" alt="日程表应用图标" width="44" height="44" loading="lazy" decoding="async">
+              <div>
+                <p class="project-meta">个人项目 · Android · Java</p>
+                <h3 class="project-title">日程表 APP</h3>
+              </div>
+            </div>
+            <p class="project-desc">纯 Java、零第三方依赖的本地日程应用：今日 / 日历 / 倒数日、全屏闹钟与悬浮窗提醒、公历农历与照片皮肤，安装包约 155 KB。</p>
+          </div>
+          <div class="mini-links">
+            <a class="mini-link" href="projects.html#schedule">详情与截图</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal data-delay="120">
+          <div>
+            <p class="project-meta">个人项目 · Android · Kotlin</p>
+            <h3 class="project-title">川师校园 · 教务助手客户端</h3>
+            <p class="project-desc">Jetpack Compose 教务助手：课表 / 成绩 / 考试 / 空闲教室，统一身份认证与双后台单点登录、秒级倒计时。页面仅作技术概述。</p>
+          </div>
+          <div class="mini-links">
+            <a class="mini-link" href="projects.html#campus">项目介绍</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal data-delay="180">
+          <div>
+            <p class="project-meta">科研工具 · Python</p>
+            <h3 class="project-title">TechWiz LCD 3D 后处理脚本</h3>
+            <p class="project-desc">零配置读取 TechWiz 工程输出：指向矢网格化、分片琼斯斜入射衍射效率、远场光斑与全套 CSV，附模型自检。</p>
+          </div>
+          <div class="mini-links">
+            <a class="mini-link" href="projects.html#tecwiz">详情与图集</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="more-block" data-reveal data-delay="240">
+        <details>
+          <summary>更多项目</summary>
+          <div class="more-project-grid">
+            <article class="project-card">
+              <div>
+                <p class="project-meta">教学工具 · 单文件 HTML</p>
+                <h3 class="project-title">物理建模实验台</h3>
+                <p class="project-desc">面向高中物理的交互式实验页面，覆盖力学与电磁学十余种场景，支持逐帧动画与参数调节，单文件离线运行。</p>
+              </div>
+              <div class="mini-links">
+                <a class="mini-link" href="projects.html#lab">功能说明</a>
+              </div>
+            </article>
+            <article class="project-card">
+              <div>
+                <p class="project-meta">硬件开源 · EDA</p>
+                <h3 class="project-title">蝴蝶形开源歌词 PCB 挂件</h3>
+                <p class="project-desc">嘉立创 EDA Pro 设计的蝴蝶造型 PCB，歌词以丝印与走线呈现，附配色脚本批量调整焊盘与走线颜色。</p>
+              </div>
+              <div class="mini-links">
+                <a class="mini-link" href="projects.html#pcb">设计说明</a>
+              </div>
+            </article>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="card" id="practice">
+      <div class="sec-head" data-reveal>
+        <div>
+          <span class="sec-kicker">Social Practice</span>
+          <h2>社会实践</h2>
+        </div>
+        <a class="sec-more" href="practice.html">详情与照片 <span class="arw" aria-hidden="true">→</span></a>
+      </div>
+
+      <article class="practice-card" data-reveal data-delay="60">
+        <button class="practice-cover-wrap" type="button" data-lightbox data-group="home"
+          data-full="assets/practice/xx-banner.webp"
+          data-caption="2026 暑期三下乡：物理学院“格物追光 筑梦兴乡”实践团在天府新区官塘新村"
+          aria-label="放大查看：三下乡活动现场横幅">
+          <img class="practice-cover" src="assets/practice/xx-banner.webp" alt="三下乡社会实践团队横幅合影" loading="lazy" decoding="async">
+        </button>
+        <div>
+          <h3 class="item-title">格物追光 筑梦兴乡 · 2026 暑期三下乡</h3>
+          <div class="practice-meta">
+            <span>2026-07-19 → 07-26</span>
+            <span>天府新区 · 官塘新村</span>
+            <span>物理学院实践团</span>
+          </div>
+          <ul class="practice-points">
+            <li><strong>共建阵地：</strong>校村座谈调研后完成社会实践基地授牌，建立长效助学与科普服务纽带。</li>
+            <li><strong>助学课堂：</strong>每日分学科陪伴辅导暑期作业，缓解乡村家庭暑期看管压力。</li>
+            <li><strong>趣味实验：</strong>平衡纸条蜻蜓、橡皮筋吉他、水果电池、激光丁达尔效应、色素毛细爬升——把物理实验室搬进乡村小院。</li>
+          </ul>
+          <div class="mini-links">
+            <a class="mini-link" href="practice.html#xx2026">详情与照片</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="practice-card" data-reveal data-delay="120">
+        <button class="practice-cover-wrap" type="button" data-lightbox data-group="home"
+          data-full="assets/practice/dire-team.webp"
+          data-caption="2025 暑期“青春逐能”实践团在遂宁市安居区粮油现代农业园区政务服务中心"
+          aria-label="放大查看：青春逐能实践团合影">
+          <img class="practice-cover" src="assets/practice/dire-team.webp" alt="青春逐能实践团在遂宁安居区合影" loading="lazy" decoding="async">
+        </button>
+        <div>
+          <h3 class="item-title">青春逐能 · 遂宁地热农业专题调研</h3>
+          <div class="practice-meta">
+            <span>2025-07-28 → 07-30</span>
+            <span>遂宁 · 安居区三家镇</span>
+            <span>地热资源开发利用</span>
+          </div>
+          <ul class="practice-points">
+            <li><strong>废弃气井变身能量源：</strong>磨溪 X210 井出井水年供热量折算约 2022 吨标准煤，支撑全国首个低碳地热现代农业产业园区。</li>
+            <li><strong>梯级利用：</strong>“发电—供热—种养”三级利用链，覆盖安叁农机合作社烘干中心与三家大米园区全链条闭环。</li>
+            <li><strong>个人荣誉：</strong>地热资源产教融合综合利用项目 · 优秀个人（2025-10）。</li>
+          </ul>
+          <div class="mini-links">
+            <a class="mini-link" href="practice.html#dire2025">详情与照片</a>
+            <a class="mini-link" href="certs.html">相关证书</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="card" id="experience">
+      <div class="sec-head" data-reveal>
+        <div>
+          <span class="sec-kicker">Education &amp; Service</span>
+          <h2>经历与获奖</h2>
+        </div>
+        <a class="sec-more" href="certs.html">证书墙 <span class="arw" aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="experience-awards-grid">
+        <div class="info-panel" data-reveal data-delay="60">
+          <h3>教育与学生工作</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="tl-dot" data-tone="indigo" aria-hidden="true">24</span>
+              <div>
+                <p class="timeline-time">2024 – 至今</p>
+                <p class="timeline-title">成都理工大学 物理学院 · 应用物理学本科</p>
+                <p class="timeline-note">综合考评与学业成绩均位于专业前列</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <span class="tl-dot" data-tone="jade" aria-hidden="true">班</span>
+              <div>
+                <p class="timeline-time">2024 – 至今</p>
+                <p class="timeline-title">2024 级应用物理学 3 班 · 班长</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <span class="tl-dot" data-tone="amber" aria-hidden="true">助</span>
+              <div>
+                <p class="timeline-time">2025 – 至今</p>
+                <p class="timeline-title">物理学院辅导员助理 · 应用物理学党支部支委</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <span class="tl-dot" data-tone="seal" aria-hidden="true">主</span>
+              <div>
+                <p class="timeline-time">2026 – 至今</p>
+                <p class="timeline-title">物理学院学生会执行主席</p>
+                <p class="timeline-note">成都理工大学第十七届学生代表大会委员会委员</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-panel" data-reveal data-delay="120">
+          <h3>精选获奖</h3>
+          <div class="award-list">
+            <span class="award-chip" data-tone="seal">蓝桥杯全国总决赛 · Python B 组二等奖 <i>2026</i></span>
+            <span class="award-chip" data-tone="indigo">蓝桥杯四川赛区 · 一等奖 <i>2026</i></span>
+            <span class="award-chip" data-tone="seal">全国大学生物理实验竞赛 · 二等奖 <i>2025</i></span>
+            <span class="award-chip" data-tone="indigo">西南地区物理实验竞赛 · 一等奖 <i>2025</i></span>
+            <span class="award-chip" data-tone="indigo">码蹄杯程序设计 · 四川赛区银奖 <i>2026</i></span>
+            <span class="award-chip" data-tone="jade">优秀共青团员 <i>2026</i></span>
+            <span class="award-chip" data-tone="jade">地热资源产教融合项目 · 优秀个人 <i>2025</i></span>
+            <span class="award-chip" data-tone="jade">志愿四川 · 168.5 小时 <i>2026</i></span>
+          </div>
+          <details>
+            <summary>更多获奖与立项</summary>
+            <div class="award-list">
+              <span class="award-chip">全国大学生数学竞赛 · 三等奖 <i>2025</i></span>
+              <span class="award-chip">全国部分地区大学生物理竞赛 · 二等奖 <i>2025</i></span>
+              <span class="award-chip">码蹄杯全国赛 · 优秀奖 <i>2026</i></span>
+              <span class="award-chip">大学生创新训练计划 · 省级立项 <i>2026</i></span>
+              <span class="award-chip">大学生课外科技项目 · 立项 <i>2026</i></span>
+              <span class="award-chip">NCRE · Python 二级 <i>2026</i></span>
+            </div>
+          </details>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt" id="explore">
-      <div class="container">
-        <h2 class="section-title" data-reveal>更多内容</h2>
-        <div class="entry-grid">
-          <a class="entry" href="certs.html" data-reveal data-delay="60">
-            <span class="entry-num">01</span>
-            <h3>证书与获奖</h3>
-            <p>程序设计、物理实验、数学建模等竞赛奖项，以及荣誉、实践与技能证书。</p>
-            <span class="entry-go">查看全部<span>→</span></span>
-          </a>
-
-          <a class="entry" href="research.html" data-reveal data-delay="140">
-            <span class="entry-num">02</span>
-            <h3>科研经历</h3>
-            <p>计算光学器件逆向设计、二维材料第一性原理计算、机器学习预测与统计物理数值研究。</p>
-            <span class="entry-go">查看全部<span>→</span></span>
-          </a>
-
-          <a class="entry" href="projects.html" data-reveal data-delay="220">
-            <span class="entry-num">03</span>
-            <h3>项目与作品</h3>
-            <p>Android 客户端、数学建模求解、硬件开源设计与交互式教学页面。</p>
-            <span class="entry-go">查看全部<span>→</span></span>
-          </a>
+    <section class="card" id="contact">
+      <div class="sec-head" data-reveal>
+        <div>
+          <span class="sec-kicker">Contact</span>
+          <h2>欢迎交流</h2>
         </div>
+        <a class="sec-more" href="contact.html">联系页 <span class="arw" aria-hidden="true">→</span></a>
       </div>
-    </section>
-
-    <section class="cta">
-      <div class="container">
-        <h2 data-reveal>欢迎交流</h2>
-        <p data-reveal data-delay="80">科研合作、竞赛组队或技术交流都可以直接联系我。</p>
-        <a class="btn btn-primary" href="contact.html" data-reveal data-delay="160">联系方式</a>
+      <div class="contact-mail" data-reveal data-delay="60">
+        <p class="mail-label">邮箱 / Email</p>
+        <div class="mail-row">
+          <a class="mail-link" id="mail-link" href="mailto:huangyong@stu.cdut.edu.cn">huangyong@stu.cdut.edu.cn</a>
+          <button class="copy-btn" type="button" id="copy-mail" data-mail="huangyong@stu.cdut.edu.cn">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+              <rect x="5.3" y="5.3" width="8.4" height="8.4"></rect>
+              <path d="M10.7 5.3V2.3H2.3v8.4h3"></path>
+            </svg>
+            <span id="copy-label">复制</span>
+          </button>
+        </div>
+        <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+        <p class="contact-hint">科研合作、竞赛组队或技术交流都可以直接来信，请简要说明事由。</p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <p>© <span id="year">2026</span> 黄永 · 个人主页</p>
-      <p class="footer-note">本站为纯静态页面，不收集任何访问数据。</p>
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> 黄永 · 成都理工大学物理学院</p>
+      <p class="footer-note">纯静态页面 · 不收集任何访问数据</p>
+      <button class="to-top" type="button" id="to-top">回到顶部<span class="arw" aria-hidden="true">↑</span></button>
     </div>
   </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片大图" hidden>
+    <button class="lightbox-close" type="button" aria-label="关闭">&times;</button>
+    <button class="lightbox-nav lightbox-prev" type="button" aria-label="上一张">&#8249;</button>
+    <figure class="lightbox-figure">
+      <div class="lightbox-stage">
+        <img id="lightbox-img" alt="">
+      </div>
+      <figcaption>
+        <span class="lightbox-bar">
+          <span class="lightbox-counter" id="lightbox-counter"></span>
+          <span id="lightbox-caption"></span>
+        </span>
+        <span class="lightbox-hint">← → 切换 · Esc 关闭</span>
+      </figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" type="button" aria-label="下一张">&#8250;</button>
+  </div>
 
   <script src="js/main.js"></script>
 </body>

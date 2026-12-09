@@ -19,7 +19,7 @@ site/                     站点根目录（发布内容）
   assets/avatar.jpg       头像
   assets/certs/           证书缩略图（640×480，WebP）
   assets/certs/full/      证书大图（最长边 1600，WebP）
-docs/                     项目书等说明文档（不发布）
+docs/                     项目书等内部文档（仅本地保留，不进仓库）
 ```
 
 ## 动效约定

@@ -49,10 +49,22 @@ const CERTS = [
     full: "assets/certs/full/2025_phys_prov_2nd.webp"
   },
   {
+    title: "2024 年新生演讲比赛 · 优秀奖",
+    cat: "竞赛", level: "院级", date: "2024-09",
+    thumb: "assets/certs/2024_yanjiang_youxiujiang.webp",
+    full: "assets/certs/full/2024_yanjiang_youxiujiang.webp"
+  },
+  {
     title: "优秀共青团员",
     cat: "荣誉", level: "校级", date: "2026-05",
     thumb: "assets/certs/2026_youxiu_gongqingtuanyuan.webp",
     full: "assets/certs/full/2026_youxiu_gongqingtuanyuan.webp"
+  },
+  {
+    title: "2024—2025 学年 · 优秀学生",
+    cat: "荣誉", level: "校级", date: "2025-12",
+    thumb: "assets/certs/2025_youxiu_xuesheng.webp",
+    full: "assets/certs/full/2025_youxiu_xuesheng.webp"
   },
   {
     title: "地热资源产教融合综合利用项目 · 优秀个人",
@@ -61,10 +73,34 @@ const CERTS = [
     full: "assets/certs/full/2025_dire_youxiu_geren.webp"
   },
   {
+    title: "第 74 期党校入党积极分子培训班 · 副班长聘书",
+    cat: "学生工作", level: "院级", date: "2025-04",
+    thumb: "assets/certs/2025_dangxiao_fubanzhang.webp",
+    full: "assets/certs/full/2025_dangxiao_fubanzhang.webp"
+  },
+  {
+    title: "“逐光工程”暨入团积极分子培训班 · 组长聘书",
+    cat: "学生工作", level: "院级", date: "2025-04",
+    thumb: "assets/certs/2025_zhuguang_zuzhang.webp",
+    full: "assets/certs/full/2025_zhuguang_zuzhang.webp"
+  },
+  {
+    title: "2024 年新生骨干训练营 · 结业证书",
+    cat: "学生工作", level: "校级", date: "2024-11",
+    thumb: "assets/certs/2024_gugan_xunlian_jieye.webp",
+    full: "assets/certs/full/2024_gugan_xunlian_jieye.webp"
+  },
+  {
     title: "志愿四川 · 志愿服务证明（168.5 小时）",
     cat: "实践", level: "省级", date: "2026-09",
     thumb: "assets/certs/2026_zhiyuan_sichuan.webp",
     full: "assets/certs/full/2026_zhiyuan_sichuan.webp"
+  },
+  {
+    title: "成理优秀学子“母校行” · 志愿者证书",
+    cat: "实践", level: "校级", date: "2025-05",
+    thumb: "assets/certs/2025_muxiaoxing_zhiyuanzhe.webp",
+    full: "assets/certs/full/2025_muxiaoxing_zhiyuanzhe.webp"
   },
   {
     title: "大学生课外科技项目 · 立项",
@@ -86,7 +122,7 @@ const CERTS = [
   }
 ];
 
-const CATEGORY_ORDER = ["竞赛", "科研", "荣誉", "实践", "技能"];
+const CATEGORY_ORDER = ["竞赛", "科研", "荣誉", "学生工作", "实践", "技能"];
 
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 

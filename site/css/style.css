@@ -1176,6 +1176,7 @@ details .shot-row { margin-top: 10px; }
 .cert-level[data-level="国家级"] { color: var(--seal); }
 .cert-level[data-level="省级"] { color: var(--indigo); }
 .cert-level[data-level="校级"] { color: var(--jade); }
+.cert-level[data-level="院级"] { color: var(--amber); }
 
 /* ---------- contact ---------- */
 .contact-mail { padding: 6px 0 2px; }

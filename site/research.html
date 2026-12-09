@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>科研经历 · 黄永</title>
-  <meta name="description" content="黄永的科研经历：莫尔 PBLC 偏振斯格明子、宽带液晶偏振光栅逆向设计、二维材料第一性原理计算、机器学习带边预测与统计物理数值研究，附仿真图与结果图。">
+  <meta name="description" content="黄永的科研经历：莫尔 PBLC 偏振斯格明子、宽带液晶偏振光栅逆向设计、消色差变焦莫尔 PB 透镜、二维材料第一性原理计算、机器学习带边预测与统计物理数值研究，附论文与仿真结果图。">
   <meta name="author" content="黄永">
   <meta name="theme-color" content="#f4f5f7">
   <link rel="icon" href="favicon.svg">
@@ -50,7 +50,7 @@
         <aside class="research-aside" data-reveal data-delay="240">
           <p class="aside-label">研究方向</p>
           <nav class="research-nav" id="research-nav" aria-label="研究方向索引">
-            <a href="#optics">计算光学<span>03</span></a>
+            <a href="#optics">计算光学<span>04</span></a>
             <a href="#materials">二维材料<span>02</span></a>
             <a href="#ml">机器学习<span>01</span></a>
             <a href="#statphys">统计物理<span>01</span></a>
@@ -63,7 +63,7 @@
             <div class="group-head">
               <span class="mono">A</span>
               <h2>计算光学</h2>
-              <span class="group-count">3 项</span>
+              <span class="group-count">4 项</span>
             </div>
 
             <article class="research-entry">
@@ -75,7 +75,7 @@
                 </div>
                 <h3 class="item-title">莫尔 PBLC 双层扭转产生偏振斯格明子</h3>
                 <p class="entry-en">Polarization skyrmions from moiré twisted Pancharatnam–Berry liquid crystal bilayers</p>
-                <p class="entry-text">两片 48 μm 三角周期、1.08 μm 像素的 PB 相位液晶（E7，532 nm 圆偏振入射）通过相对扭转与层间传播选择亮区偏振拓扑。无 q 波片时，1° 扭角在 1.20 / 1.50 mm 毫米近场给出 22 个跨网格匹配的单位拓扑荷（19 正、3 负），代表核心 Q≈+0.991；加入 q=1/2 波片后，傅里叶面 20° 出现 1 个中央单位荷、60° 出现 5 个（Q≈+0.990），并核验了 q 板机械旋转下的 Néel/Bloch 型切换。已完成的对照包括仅 q 波片、单层 PBLC 与标量衍射复制参考，用以区分偏振通道重构与平移副本。全部数值为所设模型内的仿真预测，实验验证按投稿优先级推进。</p>
+                <p class="entry-text">两片 48 μm 三角周期、1.08 μm 像素的 PB 相位液晶（E7，532 nm 圆偏振入射）通过相对扭转与层间传播选择亮区偏振拓扑。无 q 波片时，1° 扭角在 1.20 mm 毫米近场给出 22 个跨网格匹配的单位拓扑荷（19 正、3 负），1.50 mm 给出 19 个，代表核心 Q≈+0.991；加入 q=1/2 波片后，傅里叶面 20° 出现 1 个中央单位荷、60° 出现 5 个（Q≈+0.990），q 板机械整周旋转下中央单元在 Bloch-like 与 Néel-like 之间切换。对照包括仅 q 波片、单层 PBLC 与标量衍射复制参考：远场阵列可由均匀偏振变换后的副本解释，故论证聚焦无 q 波片的近场生成。全部数值为所设模型内的仿真预测，实验验证按投稿优先级推进。</p>
                 <div class="entry-figs">
                   <button class="pub-cover-wrap" type="button" data-lightbox data-group="moire"
                     data-full="assets/research/moire-nearfield.webp"
@@ -92,25 +92,25 @@
                       <span class="fig-cap">傅里叶面逐斑复核</span>
                     </button>
                     <button class="fig" type="button" data-lightbox data-group="moire"
-                      data-full="assets/research/moire-director.webp"
-                      data-caption="单层三角周期 E7 PBLC 光轴指向矢分布（12 μm 晶格常数）"
-                      aria-label="放大查看：光轴指向矢分布">
-                      <img src="assets/research/moire-director.webp" alt="三角周期 PBLC 光轴指向矢分布" loading="lazy" decoding="async">
-                      <span class="fig-cap">光轴指向矢</span>
-                    </button>
-                    <button class="fig" type="button" data-lightbox data-group="moire"
-                      data-full="assets/research/moire-twist.webp"
-                      data-caption="准静态相对旋转：固定核心拓扑荷与莫尔端口输入功率随扭角变化（接触模型）"
-                      aria-label="放大查看：扭角响应曲线">
-                      <img src="assets/research/moire-twist.webp" alt="拓扑荷与端口功率随扭角变化曲线" loading="lazy" decoding="async">
-                      <span class="fig-cap">扭角响应</span>
-                    </button>
-                    <button class="fig" type="button" data-lightbox data-group="moire"
                       data-full="assets/research/moire-count.webp"
                       data-caption="傅里叶面斯格明子数目随整周扭角的变化（加 q 波片双层）"
                       aria-label="放大查看：单位荷数目随扭角变化">
                       <img src="assets/research/moire-count.webp" alt="单位荷数目随扭角变化" loading="lazy" decoding="async">
                       <span class="fig-cap">荷数随扭角</span>
+                    </button>
+                    <button class="fig" type="button" data-lightbox data-group="moire"
+                      data-full="assets/research/moire-replica.webp"
+                      data-caption="远场复制对照：60° 五个离轴单元逐单元拟合，标量 / 旋转 / Jones 副本的 Stokes RMS 对照（仿真）"
+                      aria-label="放大查看：远场复制对照">
+                      <img src="assets/research/moire-replica.webp" alt="60 度五个单元与标量旋转 Jones 副本逐单元拟合对照" loading="lazy" decoding="async">
+                      <span class="fig-cap">远场复制对照</span>
+                    </button>
+                    <button class="fig" type="button" data-lightbox data-group="moire"
+                      data-full="assets/research/moire-qrot.webp"
+                      data-caption="q 板机械整周旋转：中央单元赤道螺旋度、闭合域拓扑荷（Q≈+0.990）与最低亮度，Bloch-like ↔ Néel-like 切换（仿真）"
+                      aria-label="放大查看：q 板旋转切换">
+                      <img src="assets/research/moire-qrot.webp" alt="q 板整周旋转下螺旋度拓扑荷与亮度曲线" loading="lazy" decoding="async">
+                      <span class="fig-cap">q 板旋转切换</span>
                     </button>
                   </div>
                 </div>
@@ -135,18 +135,32 @@
                 <p class="entry-text">围绕多层扭曲液晶偏振光栅的宽带衍射效率问题，提出基于梯度的逆向设计方法，同时优化各层厚度与光轴分布，完成器件建模、参数优化与实验验证。论文已投稿至 Optica 旗下期刊，审稿中。</p>
                 <div class="entry-figs">
                   <button class="pub-cover-wrap" type="button" data-lightbox data-group="lcpg"
-                    data-full="assets/research/lcpg-heatmaps.webp"
-                    data-caption="多层扭曲 LCPG：宽带衍射效率随结构参数的热图（仿真）"
-                    aria-label="放大查看：效率参数热图">
-                    <img class="pub-cover" src="assets/research/lcpg-heatmaps.webp" alt="液晶偏振光栅宽带效率热图" loading="lazy" decoding="async">
+                    data-full="assets/research/lcpg-maps.webp"
+                    data-caption="宽带宽角转换效率：PSO 与 RADI-LCPG 的标称及 ±1% 误差响应与符号增益（论文图，E7 色散拟合）"
+                    aria-label="放大查看：宽带宽角转换效率对照">
+                    <img class="pub-cover" src="assets/research/lcpg-maps.webp" alt="PSO 与 RADI-LCPG 宽带宽角转换效率热图与增益" loading="lazy" decoding="async">
                   </button>
                   <div class="fig-strip">
                     <button class="fig" type="button" data-lightbox data-group="lcpg"
-                      data-full="assets/research/lcpg-truecolor.webp"
-                      data-caption="逆向设计器件的真彩色左旋圆偏振衍射响应与效率谱（仿真）"
-                      aria-label="放大查看：真彩色衍射响应">
-                      <img src="assets/research/lcpg-truecolor.webp" alt="器件真彩色衍射响应与效率谱" loading="lazy" decoding="async">
-                      <span class="fig-cap">真彩色衍射响应</span>
+                      data-full="assets/research/lcpg-device.webp"
+                      data-caption="N 层扭曲 LCPG 器件构造：衬底 / 光对齐层 / 各层厚度与总扭转，LCP 入射转换 RCP 进入一级衍射（论文图）"
+                      aria-label="放大查看：器件构造">
+                      <img src="assets/research/lcpg-device.webp" alt="多层扭曲液晶偏振光栅器件构造示意" loading="lazy" decoding="async">
+                      <span class="fig-cap">器件构造</span>
+                    </button>
+                    <button class="fig" type="button" data-lightbox data-group="lcpg"
+                      data-full="assets/research/lcpg-bench.webp"
+                      data-caption="三组独立初始化：PSO、局部梯度精修与完整 RADI-LCPG 在独立误差下的最小转换效率与总厚度（论文图）"
+                      aria-label="放大查看：优化基准对照">
+                      <img src="assets/research/lcpg-bench.webp" alt="PSO 梯度精修与 RADI-LCPG 误差鲁棒性基准" loading="lazy" decoding="async">
+                      <span class="fig-cap">误差鲁棒基准</span>
+                    </button>
+                    <button class="fig" type="button" data-lightbox data-group="lcpg"
+                      data-full="assets/research/lcpg-hessian.webp"
+                      data-caption="固定结构泄漏效率 Hessian 的 12×12 元素与全部特征值：厚度 / 扭转率块的局部敏感性（论文图）"
+                      aria-label="放大查看：Hessian 敏感性">
+                      <img src="assets/research/lcpg-hessian.webp" alt="泄漏效率 Hessian 元素与特征值谱" loading="lazy" decoding="async">
+                      <span class="fig-cap">Hessian 敏感性</span>
                     </button>
                   </div>
                 </div>
@@ -165,22 +179,61 @@
               <span class="entry-index">03</span>
               <div>
                 <div class="entry-top">
+                  <span class="status" data-tone="magenta">在研</span>
+                  <span class="entry-role">数值设计 · 2026</span>
+                </div>
+                <h3 class="item-title">消色差变焦莫尔 PB 透镜的 RGB 近共焦设计</h3>
+                <p class="entry-en">Achromatic varifocal moiré Pancharatnam–Berry lens with near-confocal RGB focusing</p>
+                <p class="entry-text">两片复合 PBLC 各含六段连续扭转，构成宽带 / 选绿 / 选红三个独立入口图案单元；RCP 入射下相对扭转 30°–60° 使 450 / 532 / 633 nm 三色共同像面由 53.2 μm 连续移至 25.2 μm（约 2.11 倍变焦），三色焦斑效率约 67–71%、轴上峰位差 ≤0.15 μm，实现近共焦消色差变焦。模型为局域无损 Jones 薄片与非傍轴标量传播，保留 64 条相干偏振路径叠加，配套 34 项物理 / 数值测试；全部效率为所设模型内的仿真预测。</p>
+                <div class="entry-figs">
+                  <button class="pub-cover-wrap" type="button" data-lightbox data-group="lens"
+                    data-full="assets/research/lens-spots.webp"
+                    data-caption="三转角（30 / 45 / 60°）× 三波长（450 / 532 / 633 nm）焦斑，百分数为绝对焦斑效率（仿真）"
+                    aria-label="放大查看：三转角三波长焦斑">
+                    <img class="pub-cover" src="assets/research/lens-spots.webp" alt="RGB 三波长三转角焦斑与效率标签" loading="lazy" decoding="async">
+                  </button>
+                  <div class="fig-strip">
+                    <button class="fig" type="button" data-lightbox data-group="lens"
+                      data-full="assets/research/lens-zoom.webp"
+                      data-caption="变焦与共焦轨迹：三色轴上峰位随相对转角变化与 RGB 焦点分离（≤0.15 μm，仿真）"
+                      aria-label="放大查看：变焦与共焦轨迹">
+                      <img src="assets/research/lens-zoom.webp" alt="三色轴上峰位与焦点分离随转角曲线" loading="lazy" decoding="async">
+                      <span class="fig-cap">变焦与共焦轨迹</span>
+                    </button>
+                    <button class="fig" type="button" data-lightbox data-group="lens"
+                      data-full="assets/research/lens-axial.webp"
+                      data-caption="共同像面轴向强度：三色近共焦峰（各颜色按自身峰值归一化，仿真）"
+                      aria-label="放大查看：轴向强度">
+                      <img src="assets/research/lens-axial.webp" alt="三色轴向强度近共焦峰" loading="lazy" decoding="async">
+                      <span class="fig-cap">轴向近共焦峰</span>
+                    </button>
+                    <button class="fig" type="button" data-lightbox data-group="lens"
+                      data-full="assets/research/lens-encoding.webp"
+                      data-caption="六段连续扭转 PB 入口编码：三个独立单元 U0 / U1 / U2 的光轴方位分布"
+                      aria-label="放大查看：PB 入口编码">
+                      <img src="assets/research/lens-encoding.webp" alt="六段连续扭转 PB 入口光轴编码" loading="lazy" decoding="async">
+                      <span class="fig-cap">PB 入口编码</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="tag-row">
+                  <span class="tag">几何相位</span>
+                  <span class="tag">莫尔透镜</span>
+                  <span class="tag">消色差变焦</span>
+                  <span class="tag">Jones 模型</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="research-entry">
+              <span class="entry-index">04</span>
+              <div>
+                <div class="entry-top">
                   <span class="status" data-tone="seal">立项</span>
                   <span class="entry-role">项目负责人 · 2026</span>
                 </div>
                 <h3 class="item-title">基于几何相位液晶偏振器件的高效光场调控及成像</h3>
                 <p class="entry-text">主持省级大学生创新训练计划项目，同时立项为成都理工大学 2026 年度大学生课外科技项目。研究几何相位液晶器件对光场偏振态与波前的调控规律，搭建复合偏振光栅曝光光路，并探索其在成像系统中的应用。</p>
-                <div class="entry-figs">
-                  <button class="pub-cover-wrap" type="button" data-lightbox data-group="setup"
-                    data-full="assets/research/setup-3d.webp"
-                    data-caption="复合偏振光栅曝光光路三维示意（本人绘制）"
-                    aria-label="放大查看：曝光光路三维示意">
-                    <img class="pub-cover" src="assets/research/setup-3d.webp" alt="复合偏振光栅曝光光路三维渲染" loading="lazy" decoding="async">
-                  </button>
-                  <div class="fig-strip">
-                    <span class="muted">光路建模与器件排布示意；实验进展随项目推进更新。</span>
-                  </div>
-                </div>
                 <div class="tag-row">
                   <span class="tag">几何相位</span>
                   <span class="tag">偏振调控</span>
@@ -198,7 +251,7 @@
             </div>
 
             <article class="research-entry">
-              <span class="entry-index">04</span>
+              <span class="entry-index">05</span>
               <div>
                 <div class="entry-top">
                   <span class="status" data-tone="amber">稿件</span>
@@ -209,22 +262,22 @@
                 <p class="entry-text">使用密度泛函理论系统研究二维三元氮化物 Zn<sub>2</sub>VN<sub>3</sub> 的八种多型（单层、AA 与 AB 双层、AAA/AAB/ABA/ABB/ABC 三层），评估其能量、动力学与力学稳定性，并表征电子结构、层分辨带边态、界面电荷重分布、功函数、面内光学吸收与各向异性弹性。稿件已按 The Journal of Physical Chemistry Letters 格式整理。</p>
                 <div class="entry-figs">
                   <button class="pub-cover-wrap" type="button" data-lightbox data-group="z2vn3"
-                    data-full="assets/research/z2vn3-elf.webp"
-                    data-caption="Zn₂VN₃：AA 与 AB 双层电子局域函数（ELF）对比"
-                    aria-label="放大查看：电子局域函数对比">
-                    <img class="pub-cover" src="assets/research/z2vn3-elf.webp" alt="AA 与 AB 双层电子局域函数" loading="lazy" decoding="async">
+                    data-full="assets/research/z2vn3-structures.webp"
+                    data-caption="Zn₂VN₃ 单层与八种多型弛豫结构侧视（1、AA、AB、AAA、AAB、ABA、ABB、ABC；论文图）"
+                    aria-label="放大查看：八种多型结构">
+                    <img class="pub-cover" src="assets/research/z2vn3-structures.webp" alt="单层与少层 Zn2VN3 八种多型结构侧视" loading="lazy" decoding="async">
                   </button>
                   <div class="fig-strip">
                     <button class="fig" type="button" data-lightbox data-group="z2vn3"
-                      data-full="assets/research/z2vn3-stacking.webp"
-                      data-caption="Zn₂VN₃ ABC 三层堆垛结构（球棍模型）"
-                      aria-label="放大查看：ABC 三层堆垛结构">
-                      <img src="assets/research/z2vn3-stacking.webp" alt="ABC 三层堆垛球棍模型" loading="lazy" decoding="async">
-                      <span class="fig-cap">ABC 三层堆垛</span>
+                      data-full="assets/research/z2vn3-bands.webp"
+                      data-caption="八种多型 HSE06 能带结构与间接带隙箭头（论文图）"
+                      aria-label="放大查看：HSE06 能带">
+                      <img src="assets/research/z2vn3-bands.webp" alt="八种多型 HSE06 能带与带隙标注" loading="lazy" decoding="async">
+                      <span class="fig-cap">HSE06 能带与带隙</span>
                     </button>
                     <button class="fig" type="button" data-lightbox data-group="z2vn3"
                       data-full="assets/research/z2vn3-elastic.webp"
-                      data-caption="八种多型的面内弹性各向异性：杨氏模量、剪切模量与泊松比极图"
+                      data-caption="八种多型的面内弹性各向异性：杨氏模量、剪切模量与泊松比极图（论文图）"
                       aria-label="放大查看：面内弹性各向异性">
                       <img src="assets/research/z2vn3-elastic.webp" alt="面内弹性各向异性极图" loading="lazy" decoding="async">
                       <span class="fig-cap">面内弹性各向异性</span>
@@ -242,7 +295,7 @@
             </article>
 
             <article class="research-entry">
-              <span class="entry-index">05</span>
+              <span class="entry-index">06</span>
               <div>
                 <div class="entry-top">
                   <span class="status" data-tone="indigo">建模</span>
@@ -268,7 +321,7 @@
             </div>
 
             <article class="research-entry">
-              <span class="entry-index">06</span>
+              <span class="entry-index">07</span>
               <div>
                 <div class="entry-top">
                   <span class="status" data-tone="amber">探索</span>
@@ -283,15 +336,6 @@
                     aria-label="放大查看：PBE 与 HSE06 带隙散点">
                     <img class="pub-cover" src="assets/research/ml-scatter.webp" alt="PBE 与 HSE06 带隙配对散点图" loading="lazy" decoding="async">
                   </button>
-                  <div class="fig-strip">
-                    <button class="fig" type="button" data-lightbox data-group="ml"
-                      data-full="assets/research/ml-curve.webp"
-                      data-caption="组成 Transformer 训练 / 验证曲线（基线模型，探索阶段）"
-                      aria-label="放大查看：训练曲线">
-                      <img src="assets/research/ml-curve.webp" alt="组成 Transformer 训练与验证曲线" loading="lazy" decoding="async">
-                      <span class="fig-cap">基线训练曲线</span>
-                    </button>
-                  </div>
                 </div>
                 <div class="tag-row">
                   <span class="tag">Δ-learning</span>
@@ -311,7 +355,7 @@
             </div>
 
             <article class="research-entry">
-              <span class="entry-index">07</span>
+              <span class="entry-index">08</span>
               <div>
                 <div class="entry-top">
                   <span class="status" data-tone="jade">开源</span>
@@ -322,25 +366,32 @@
                 <p class="entry-text">研究时间关联噪声下的弹道沉积生长模型，完成严格二元两时统计匹配、协方差扰动以及时长、周期与模态控制等数值实验，配套 85 项测试与 SHA-256 校验清单。数值数据与复现代码已在 GitHub 发布。</p>
                 <div class="entry-figs">
                   <button class="pub-cover-wrap" type="button" data-lightbox data-group="bd"
-                    data-full="assets/research/bd-morphology.webp"
-                    data-caption="不同时间关联强度下的沉积表面形貌（数值模拟）"
-                    aria-label="放大查看：沉积表面形貌">
-                    <img class="pub-cover" src="assets/research/bd-morphology.webp" alt="时间关联弹道沉积表面形貌" loading="lazy" decoding="async">
+                    data-full="assets/research/bd-strict.webp"
+                    data-caption="严格二元对照：独立符号 vs 平稳宇称块的宽度演化、晚窗宽度比、有效指数差与空间谱（稿件图）"
+                    aria-label="放大查看：严格二元对照">
+                    <img class="pub-cover" src="assets/research/bd-strict.webp" alt="独立符号与平稳宇称块粗糙化对照四面板" loading="lazy" decoding="async">
                   </button>
                   <div class="fig-strip">
                     <button class="fig" type="button" data-lightbox data-group="bd"
-                      data-full="assets/research/bd-structure.webp"
-                      data-caption="生长指数与结构因子标度：连续 / 二元两时噪声对照"
-                      aria-label="放大查看：标度与结构因子">
-                      <img src="assets/research/bd-structure.webp" alt="生长指数与结构因子标度图" loading="lazy" decoding="async">
-                      <span class="fig-cap">标度与结构因子</span>
+                      data-full="assets/research/bd-noise.webp"
+                      data-caption="噪声统计核验：θ=0.25 连续与二元两时关联对照（稿件图）"
+                      aria-label="放大查看：噪声统计核验">
+                      <img src="assets/research/bd-noise.webp" alt="连续与二元两时噪声关联核验" loading="lazy" decoding="async">
+                      <span class="fig-cap">两时统计匹配</span>
                     </button>
                     <button class="fig" type="button" data-lightbox data-group="bd"
-                      data-full="assets/research/bd-noise.webp"
-                      data-caption="噪声统计核验：关联函数、时序与二值化对照"
-                      aria-label="放大查看：噪声统计核验">
-                      <img src="assets/research/bd-noise.webp" alt="噪声统计核验图" loading="lazy" decoding="async">
-                      <span class="fig-cap">噪声统计核验</span>
+                      data-full="assets/research/bd-widths.webp"
+                      data-caption="晚时宽度标度：θ=0.25 三种噪声构造的宽度演化与标度（稿件图）"
+                      aria-label="放大查看：晚时宽度标度">
+                      <img src="assets/research/bd-widths.webp" alt="三种噪声构造晚时宽度标度" loading="lazy" decoding="async">
+                      <span class="fig-cap">晚时宽度标度</span>
+                    </button>
+                    <button class="fig" type="button" data-lightbox data-group="bd"
+                      data-full="assets/research/bd-convergence.webp"
+                      data-caption="对观测时长、记录周期与模态数的敏感性（稿件图）"
+                      aria-label="放大查看：时长周期模态敏感性">
+                      <img src="assets/research/bd-convergence.webp" alt="观测时长记录周期与模态数敏感性" loading="lazy" decoding="async">
+                      <span class="fig-cap">时长 / 周期 / 模态</span>
                     </button>
                   </div>
                 </div>

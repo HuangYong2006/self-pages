@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>证书与获奖 · 黄永</title>
+  <meta name="description" content="黄永的竞赛奖项、荣誉、实践与技能证书。">
+  <meta name="author" content="黄永">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="主导航">
+      <a class="brand" href="index.html">黄永</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="展开导航">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="certs.html" aria-current="page">证书与获奖</a></li>
+        <li><a href="research.html">科研经历</a></li>
+        <li><a href="projects.html">项目与作品</a></li>
+        <li><a href="contact.html">联系</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow" data-reveal>Certificates &amp; Awards</p>
+        <h1 data-reveal data-delay="60">证书与获奖</h1>
+        <p class="lead" data-reveal data-delay="140">点击卡片可查看大图。证书上的身份证号、证书编号等个人信息已做遮挡处理。</p>
+      </div>
+    </section>
+
+    <section class="page-body">
+      <div class="container">
+        <div class="filters" id="cert-filters" role="toolbar" aria-label="按类别筛选证书" data-reveal data-delay="200"></div>
+        <p class="cert-count" id="cert-count" aria-live="polite"></p>
+        <ul class="cert-grid" id="cert-grid"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> 黄永 · 个人主页</p>
+      <p class="footer-note">本站为纯静态页面，不收集任何访问数据。</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="证书大图" hidden>
+    <button class="lightbox-close" type="button" aria-label="关闭">&times;</button>
+    <button class="lightbox-nav lightbox-prev" type="button" aria-label="上一张">&#8249;</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" type="button" aria-label="下一张">&#8250;</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

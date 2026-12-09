@@ -1,0 +1,18 @@
+# 临时文件
+_tmp*
+*.tmp
+
+# 原始素材包（体积大，可能含未脱敏内容）
+*.zip
+
+# 敏感文件
+*recovery-codes*
+*身份证*
+
+# 内部文档（含学号等不公开信息，仅本地保留）
+/docs/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini

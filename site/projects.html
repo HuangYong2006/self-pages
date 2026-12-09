@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>项目与作品 · 黄永</title>
+  <meta name="description" content="黄永的个人项目与作品：Android 客户端、数学建模求解、硬件开源设计与交互式教学页面。">
+  <meta name="author" content="黄永">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="主导航">
+      <a class="brand" href="index.html">黄永</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="展开导航">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="certs.html">证书与获奖</a></li>
+        <li><a href="research.html">科研经历</a></li>
+        <li><a href="projects.html" aria-current="page">项目与作品</a></li>
+        <li><a href="contact.html">联系</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow" data-reveal>Projects</p>
+        <h1 data-reveal data-delay="60">项目与作品</h1>
+        <p class="lead" data-reveal data-delay="140">课程之外做的一些东西，从客户端开发到硬件设计。</p>
+      </div>
+    </section>
+
+    <section class="page-body">
+      <div class="container">
+        <div class="project-list">
+          <article class="card project" data-reveal data-delay="200">
+            <p class="project-meta">个人项目 · Android</p>
+            <h3>川师校园 · 教务助手客户端</h3>
+            <p>使用 Kotlin 与 Jetpack Compose 开发的校园教务客户端。技术要点包括统一身份认证流程的接入、两套教务后台数据的统一建模，以及多因子登录的轮询机制。页面仅作技术介绍，不提供安装包与接口资料。</p>
+            <ul class="tags tags-sm">
+              <li>Kotlin</li>
+              <li>Jetpack Compose</li>
+              <li>网络协议</li>
+            </ul>
+          </article>
+
+          <article class="card project" data-reveal data-delay="260">
+            <p class="project-meta">竞赛建模 · Python</p>
+            <h3>2025 年美国大学生数学建模竞赛 A 题：楼梯磨损估计</h3>
+            <p>针对楼梯踏面磨损量反演问题建立分层模型，编写求解与诊断脚本，完成累计磨损量估计与留出集误差评估，并输出可视化诊断图。</p>
+            <ul class="tags tags-sm">
+              <li>数学建模</li>
+              <li>数值计算</li>
+              <li>数据可视化</li>
+            </ul>
+          </article>
+
+          <article class="card project" data-reveal data-delay="320">
+            <p class="project-meta">硬件开源 · EDA</p>
+            <h3>蝴蝶形开源歌词 PCB 挂件</h3>
+            <p>使用嘉立创 EDA Pro 设计的蝴蝶造型 PCB 挂件，歌词以丝印与走线形式呈现，附配色脚本用于批量调整焊盘与走线颜色。</p>
+            <ul class="tags tags-sm">
+              <li>PCB 设计</li>
+              <li>嘉立创 EDA</li>
+              <li>脚本自动化</li>
+            </ul>
+          </article>
+
+          <article class="card project" data-reveal data-delay="380">
+            <p class="project-meta">教学工具 · 单文件 HTML</p>
+            <h3>物理建模实验台</h3>
+            <p>面向高中物理的交互式实验页面，覆盖力学与电磁学的十余种场景，支持逐帧动画演示与参数调节，单文件即可离线运行。</p>
+            <ul class="tags tags-sm">
+              <li>HTML / Canvas</li>
+              <li>物理仿真</li>
+              <li>教学演示</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2026</span> 黄永 · 个人主页</p>
+      <p class="footer-note">本站为纯静态页面，不收集任何访问数据。</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

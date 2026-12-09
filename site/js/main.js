@@ -2,120 +2,140 @@
 const CERTS = [
   {
     title: "蓝桥杯全国总决赛 · 软件赛 Python B 组二等奖",
+    en: "Lanqiao Cup national finals · Software, Python Group B, 2nd prize",
     cat: "竞赛", level: "国家级", date: "2026-06",
     thumb: "assets/certs/2026_lanqiao_national_2nd.webp",
     full: "assets/certs/full/2026_lanqiao_national_2nd.webp"
   },
   {
     title: "蓝桥杯四川赛区 · 软件赛 Python B 组一等奖",
+    en: "Lanqiao Cup Sichuan division · Software, Python Group B, 1st prize",
     cat: "竞赛", level: "省级", date: "2026-05",
     thumb: "assets/certs/2026_lanqiao_prov_1st.webp",
     full: "assets/certs/full/2026_lanqiao_prov_1st.webp"
   },
   {
     title: "码蹄杯程序设计大赛 · 四川赛区银奖",
+    en: "Matiji Cup programming contest · Sichuan silver award",
     cat: "竞赛", level: "省级", date: "2026-06",
     thumb: "assets/certs/2026_matiti_prov_silver.webp",
     full: "assets/certs/full/2026_matiti_prov_silver.webp"
   },
   {
     title: "码蹄杯程序设计大赛 · 全国赛优秀奖",
+    en: "Matiji Cup programming contest · national merit award",
     cat: "竞赛", level: "国家级", date: "2026-08",
     thumb: "assets/certs/2026_matiti_national_excellence.webp",
     full: "assets/certs/full/2026_matiti_national_excellence.webp"
   },
   {
     title: "全国大学生物理实验竞赛（创新）· 二等奖",
+    en: "National Undergraduate Physics Experiment Contest (Innovation) · 2nd prize",
     cat: "竞赛", level: "国家级", date: "2025-12",
     thumb: "assets/certs/2025_phys_exp_national_2nd.webp",
     full: "assets/certs/full/2025_phys_exp_national_2nd.webp"
   },
   {
     title: "西南地区大学生物理实验竞赛（创新）· 一等奖",
+    en: "Southwest China Undergraduate Physics Experiment Contest (Innovation) · 1st prize",
     cat: "竞赛", level: "省级", date: "2025-08",
     thumb: "assets/certs/2025_phys_exp_southwest_1st.webp",
     full: "assets/certs/full/2025_phys_exp_southwest_1st.webp"
   },
   {
     title: "全国大学生数学竞赛（非数学 A 类）· 三等奖",
+    en: "National Undergraduate Mathematics Competition (non-math A) · 3rd prize",
     cat: "竞赛", level: "省级", date: "2025-12",
     thumb: "assets/certs/2025_math_prov_3rd.webp",
     full: "assets/certs/full/2025_math_prov_3rd.webp"
   },
   {
     title: "全国部分地区大学生物理竞赛 · 二等奖",
+    en: "National Regional Undergraduate Physics Competition · 2nd prize",
     cat: "竞赛", level: "省级", date: "2025-12",
     thumb: "assets/certs/2025_phys_prov_2nd.webp",
     full: "assets/certs/full/2025_phys_prov_2nd.webp"
   },
   {
     title: "2024 年新生演讲比赛 · 优秀奖",
+    en: "2024 freshman speech contest · merit award",
     cat: "竞赛", level: "院级", date: "2024-09",
     thumb: "assets/certs/2024_yanjiang_youxiujiang.webp",
     full: "assets/certs/full/2024_yanjiang_youxiujiang.webp"
   },
   {
     title: "优秀共青团员",
+    en: "Outstanding Communist Youth League member",
     cat: "荣誉", level: "校级", date: "2026-05",
     thumb: "assets/certs/2026_youxiu_gongqingtuanyuan.webp",
     full: "assets/certs/full/2026_youxiu_gongqingtuanyuan.webp"
   },
   {
     title: "2024—2025 学年 · 优秀学生",
+    en: "2024–2025 academic year · Outstanding Student",
     cat: "荣誉", level: "校级", date: "2025-12",
     thumb: "assets/certs/2025_youxiu_xuesheng.webp",
     full: "assets/certs/full/2025_youxiu_xuesheng.webp"
   },
   {
     title: "地热资源产教融合综合利用项目 · 优秀个人",
+    en: "Geothermal industry–education integration project · Outstanding Individual",
     cat: "荣誉", level: "校级", date: "2025-10",
     thumb: "assets/certs/2025_dire_youxiu_geren.webp",
     full: "assets/certs/full/2025_dire_youxiu_geren.webp"
   },
   {
     title: "第 74 期党校入党积极分子培训班 · 副班长聘书",
+    en: "74th Party-school activist training class · deputy monitor appointment",
     cat: "学生工作", level: "院级", date: "2025-04",
     thumb: "assets/certs/2025_dangxiao_fubanzhang.webp",
     full: "assets/certs/full/2025_dangxiao_fubanzhang.webp"
   },
   {
     title: "“逐光工程”暨入团积极分子培训班 · 组长聘书",
+    en: "\"Chasing Light\" League-activist training class · group leader appointment",
     cat: "学生工作", level: "院级", date: "2025-04",
     thumb: "assets/certs/2025_zhuguang_zuzhang.webp",
     full: "assets/certs/full/2025_zhuguang_zuzhang.webp"
   },
   {
     title: "2024 年新生骨干训练营 · 结业证书",
+    en: "2024 freshman backbone training camp · completion certificate",
     cat: "学生工作", level: "校级", date: "2024-11",
     thumb: "assets/certs/2024_gugan_xunlian_jieye.webp",
     full: "assets/certs/full/2024_gugan_xunlian_jieye.webp"
   },
   {
     title: "志愿四川 · 志愿服务证明（168.5 小时）",
+    en: "Volunteer Sichuan · service certificate (168.5 hours)",
     cat: "实践", level: "省级", date: "2026-09",
     thumb: "assets/certs/2026_zhiyuan_sichuan.webp",
     full: "assets/certs/full/2026_zhiyuan_sichuan.webp"
   },
   {
     title: "成理优秀学子“母校行” · 志愿者证书",
+    en: "CDUT outstanding students \"back to alma mater\" · volunteer certificate",
     cat: "实践", level: "校级", date: "2025-05",
     thumb: "assets/certs/2025_muxiaoxing_zhiyuanzhe.webp",
     full: "assets/certs/full/2025_muxiaoxing_zhiyuanzhe.webp"
   },
   {
     title: "大学生课外科技项目 · 立项",
+    en: "Undergraduate Extracurricular S&T Project · funded",
     cat: "科研", level: "校级", date: "2026-05",
     thumb: "assets/certs/2026_keji_lixiang.webp",
     full: "assets/certs/full/2026_keji_lixiang.webp"
   },
   {
     title: "大学生创新训练计划项目 · 省级立项",
+    en: "Undergraduate Innovation Training Program · provincial grant",
     cat: "科研", level: "省级", date: "2026",
     thumb: "assets/certs/2026_dachuang_prov.webp",
     full: "assets/certs/full/2026_dachuang_prov.webp"
   },
   {
     title: "全国计算机等级考试 · Python 语言程序设计二级",
+    en: "NCRE · Python programming, Level 2",
     cat: "技能", level: "国家级", date: "2026-03",
     thumb: "assets/certs/2026_ncre_python2.webp",
     full: "assets/certs/full/2026_ncre_python2.webp"
@@ -151,6 +171,12 @@ function initReveal() {
   }, { rootMargin: "0px 0px -6% 0px", threshold: 0.06 });
 
   els.forEach(function (el) { io.observe(el); });
+
+  document.addEventListener("hy:lang", function () {
+    Array.prototype.forEach.call(document.querySelectorAll("[data-reveal]"), function (el) {
+      el.classList.add("is-in");
+    });
+  });
 }
 
 /* ---------- 页面切换淡出 ---------- */
@@ -188,8 +214,14 @@ function initNav() {
   function setOpen(open) {
     links.classList.toggle("is-open", open);
     toggle.setAttribute("aria-expanded", String(open));
-    toggle.setAttribute("aria-label", open ? "收起导航" : "展开导航");
+    const t = window.hyI18n.UI[window.hyI18n.lang];
+    toggle.setAttribute("aria-label", open ? t.navClose : t.navOpen);
   }
+
+  document.addEventListener("hy:lang", function () {
+    setOpen(links.classList.contains("is-open"));
+  });
+  setOpen(false);
 
   toggle.addEventListener("click", function () {
     setOpen(!links.classList.contains("is-open"));
@@ -244,6 +276,20 @@ function initToTop() {
   });
 }
 
+/* ---------- 复制回退 ---------- */
+function fallbackCopy(text) {
+  const ta = document.createElement("textarea");
+  ta.value = text;
+  ta.setAttribute("readonly", "");
+  ta.style.cssText = "position:fixed;top:0;left:-9999px;opacity:0";
+  document.body.appendChild(ta);
+  ta.select();
+  let ok = false;
+  try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+  document.body.removeChild(ta);
+  return ok;
+}
+
 /* ---------- 复制邮箱 ---------- */
 function initCopy() {
   const btn = document.getElementById("copy-mail");
@@ -253,40 +299,28 @@ function initCopy() {
 
   const mail = btn.dataset.mail;
   let timer = null;
+  let state = null;
 
-  function fallbackCopy(text) {
-    const ta = document.createElement("textarea");
-    ta.value = text;
-    ta.setAttribute("readonly", "");
-    ta.style.cssText = "position:fixed;top:0;left:-9999px;opacity:0";
-    document.body.appendChild(ta);
-    ta.select();
-    let ok = false;
-    try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
-    document.body.removeChild(ta);
-    return ok;
+  function refresh() {
+    const t = window.hyI18n.UI[window.hyI18n.lang];
+    btn.classList.toggle("is-done", state === true);
+    status.classList.toggle("is-error", state === false);
+    label.textContent = state === true ? t.copied : t.copy;
+    status.textContent = state === true ? t.copyOk : state === false ? t.copyFail : "";
   }
 
   function done(ok) {
     if (timer) clearTimeout(timer);
-    if (ok) {
-      btn.classList.add("is-done");
-      label.textContent = "已复制";
-      status.classList.remove("is-error");
-      status.textContent = "邮箱地址已复制到剪贴板。";
-    } else {
-      btn.classList.remove("is-done");
-      label.textContent = "复制";
-      status.classList.add("is-error");
-      status.textContent = "复制未成功，请手动选中上方邮箱地址。";
-    }
+    state = ok;
+    refresh();
     timer = setTimeout(function () {
-      btn.classList.remove("is-done");
-      label.textContent = "复制";
-      status.textContent = "";
-      status.classList.remove("is-error");
+      state = null;
+      refresh();
     }, 2600);
   }
+
+  document.addEventListener("hy:lang", refresh);
+  refresh();
 
   btn.addEventListener("click", function () {
     if (navigator.clipboard && window.isSecureContext) {
@@ -295,6 +329,47 @@ function initCopy() {
       });
     } else {
       done(fallbackCopy(mail));
+    }
+  });
+}
+
+/* ---------- 复制脚本源码 ---------- */
+function initCopyCode() {
+  const btn = document.getElementById("copy-code");
+  const pre = document.getElementById("tecwiz-code");
+  const label = document.getElementById("copy-code-label");
+  if (!btn || !pre || !label) return;
+
+  let timer = null;
+  let copied = false;
+
+  function refresh() {
+    const t = window.hyI18n.UI[window.hyI18n.lang];
+    btn.classList.toggle("is-done", copied);
+    label.textContent = copied ? t.copied : t.copyCode;
+  }
+
+  function done(ok) {
+    if (timer) clearTimeout(timer);
+    copied = ok;
+    refresh();
+    timer = setTimeout(function () {
+      copied = false;
+      refresh();
+    }, 2600);
+  }
+
+  document.addEventListener("hy:lang", refresh);
+  refresh();
+
+  btn.addEventListener("click", function () {
+    const text = pre.textContent;
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () {
+        done(fallbackCopy(text));
+      });
+    } else {
+      done(fallbackCopy(text));
     }
   });
 }
@@ -352,16 +427,21 @@ function initCerts() {
   }
 
   function makeCard(cert, order) {
+    const lang = window.hyI18n.lang;
+    const t = window.hyI18n.UI[lang];
+    const certTitle = lang === "en" && cert.en ? cert.en : cert.title;
+    const catLabel = t.cats[cert.cat] || cert.cat;
+    const levelLabel = t.levels[cert.level] || cert.level;
     const li = document.createElement("li");
     li.className = "cert-card";
     li.style.setProperty("--i", String(order));
     li.tabIndex = 0;
     li.setAttribute("role", "button");
-    li.setAttribute("aria-label", cert.title + "，点击查看大图");
+    li.setAttribute("aria-label", t.certAria(certTitle));
     li.setAttribute("data-lightbox", "");
     li.setAttribute("data-group", "certs");
     li.setAttribute("data-full", cert.full);
-    li.setAttribute("data-caption", cert.title + "（" + cert.level + " · " + cert.date + "）");
+    li.setAttribute("data-caption", t.certCap(certTitle, levelLabel, cert.date));
 
     const wrap = document.createElement("div");
     wrap.className = "cert-thumb-wrap";
@@ -369,7 +449,7 @@ function initCerts() {
     const img = document.createElement("img");
     img.className = "cert-thumb";
     img.src = cert.thumb;
-    img.alt = cert.title;
+    img.alt = certTitle;
     img.loading = "lazy";
     img.decoding = "async";
     wrap.appendChild(img);
@@ -379,17 +459,17 @@ function initCerts() {
 
     const title = document.createElement("h3");
     title.className = "cert-title";
-    title.textContent = cert.title;
+    title.textContent = certTitle;
 
     const meta = document.createElement("div");
     meta.className = "cert-meta";
 
     const cat = document.createElement("span");
-    cat.textContent = cert.cat;
+    cat.textContent = catLabel;
     const level = document.createElement("span");
     level.className = "cert-level";
     level.dataset.level = cert.level;
-    level.textContent = cert.level;
+    level.textContent = levelLabel;
     const date = document.createElement("span");
     date.textContent = cert.date;
 
@@ -416,7 +496,10 @@ function initCerts() {
     });
     grid.textContent = "";
     visible.forEach(function (cert, i) { grid.appendChild(makeCard(cert, i)); });
-    countEl.textContent = "共 " + visible.length + " 项" + (activeCat === "全部" ? "" : " · " + activeCat);
+    countEl.textContent = window.hyI18n.UI[window.hyI18n.lang].count(
+      visible.length,
+      activeCat === "全部" ? "" : (window.hyI18n.UI[window.hyI18n.lang].cats[activeCat] || activeCat)
+    );
   }
 
   function renderFilters() {
@@ -428,7 +511,7 @@ function initCerts() {
       btn.setAttribute("aria-pressed", String(cat === activeCat));
 
       const name = document.createElement("span");
-      name.textContent = cat;
+      name.textContent = cat === "全部" ? window.hyI18n.UI[window.hyI18n.lang].all : (window.hyI18n.UI[window.hyI18n.lang].cats[cat] || cat);
       const num = document.createElement("sup");
       num.textContent = pad2(countOf(cat));
 
@@ -448,6 +531,11 @@ function initCerts() {
 
   renderFilters();
   render();
+
+  document.addEventListener("hy:lang", function () {
+    renderFilters();
+    render();
+  });
 }
 
 /* ---------- 通用图片灯箱（证书 / 科研图 / 截图 / 实践照片） ---------- */
@@ -584,12 +672,17 @@ function initLightbox() {
   initLightbox();
   initStats();
   initCopy();
+  initCopyCode();
   initResearchNav();
   initScrollState();
   initToTop();
   initReveal();
   initPageTransition();
 
-  const yearEl = document.getElementById("year");
-  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+  function setYear() {
+    const y = document.getElementById("year");
+    if (y) y.textContent = String(new Date().getFullYear());
+  }
+  setYear();
+  document.addEventListener("hy:lang", setYear);
 })();

@@ -12,36 +12,41 @@
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-  <a class="skip-link" href="#main">跳到主要内容</a>
+  <a class="skip-link" href="#main" data-i18n="certs.1">跳到主要内容</a>
 
   <div class="progress" id="progress" aria-hidden="true"></div>
 
   <header class="site-header" id="site-header">
-    <nav class="nav container" aria-label="主导航">
-      <a class="brand" href="index.html">
+    <nav class="nav container"  data-i18n-aria="certs.aria1" aria-label="主导航">
+      <a class="brand" href="index.html" data-i18n="certs.3">
         <span class="brand-seal" aria-hidden="true">永</span>
-        <span class="brand-name">黄永</span>
+        <span class="brand-name" data-i18n="certs.2">黄永</span>
         <span class="brand-sub">CDUT · APPLIED PHYSICS</span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="展开导航">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="nav-links">
-        <li><a href="index.html">首页</a></li>
-        <li><a href="research.html">科研经历</a></li>
-        <li><a href="projects.html">项目与作品</a></li>
-        <li><a href="practice.html">社会实践</a></li>
-        <li><a href="certs.html" aria-current="page">证书与获奖</a></li>
-        <li><a href="contact.html">联系</a></li>
+        <li data-i18n="certs.5"><a href="index.html" data-i18n="certs.4">首页</a></li>
+        <li data-i18n="certs.7"><a href="research.html" data-i18n="certs.6">科研经历</a></li>
+        <li data-i18n="certs.9"><a href="projects.html" data-i18n="certs.8">项目与作品</a></li>
+        <li data-i18n="certs.11"><a href="practice.html" data-i18n="certs.10">社会实践</a></li>
+        <li data-i18n="certs.13"><a href="notes.html" data-i18n="certs.12">随笔</a></li>
+        <li data-i18n="certs.15"><a href="certs.html" aria-current="page" data-i18n="certs.14">证书与获奖</a></li>
+        <li data-i18n="certs.17"><a href="contact.html" data-i18n="certs.16">联系</a></li>
       </ul>
+    <div class="lang-switch nav-lang" id="lang-switch" role="group" aria-label="Language / 语言">
+        <button type="button" data-lang="zh" aria-pressed="true">中文</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
     </nav>
   </header>
 
   <main id="main" class="container">
     <section class="card page-head">
       <p class="eyebrow" data-reveal>Certificates &amp; Awards</p>
-      <h1 data-reveal data-delay="60">证书与获奖</h1>
-      <p class="lead" data-reveal data-delay="140">点击卡片可查看大图。证书上的身份证号、证书编号等个人信息已做遮挡处理。</p>
+      <h1 data-reveal data-delay="60" data-i18n="certs.18">证书与获奖</h1>
+      <p class="lead" data-reveal data-delay="140" data-i18n="certs.19">点击卡片可查看大图。证书上的身份证号、证书编号等个人信息已做遮挡处理。</p>
       <div class="page-head-rule draw" data-reveal data-delay="200" aria-hidden="true"></div>
     </section>
 
@@ -56,30 +61,32 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span id="year">2026</span> 黄永 · 成都理工大学物理学院</p>
-      <p class="footer-note">纯静态页面 · 不收集任何访问数据</p>
-      <button class="to-top" type="button" id="to-top">回到顶部<span class="arw" aria-hidden="true">↑</span></button>
+      <p data-i18n="certs.20">© <span id="year">2026</span> 黄永 · 成都理工大学物理学院</p>
+      <p class="footer-note" data-i18n="certs.21">纯静态页面 · 不收集任何访问数据</p>
+      <button class="to-top" type="button" id="to-top" data-i18n="certs.22">回到顶部<span class="arw" aria-hidden="true">↑</span></button>
     </div>
   </footer>
 
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="证书大图" hidden>
-    <button class="lightbox-close" type="button" aria-label="关闭">&times;</button>
-    <button class="lightbox-nav lightbox-prev" type="button" aria-label="上一张">&#8249;</button>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true"  data-i18n-aria="certs.aria2" aria-label="证书大图" hidden>
+    <button class="lightbox-close" type="button"  data-i18n-aria="certs.aria3" aria-label="关闭">&times;</button>
+    <button class="lightbox-nav lightbox-prev" type="button"  data-i18n-aria="certs.aria4" aria-label="上一张">&#8249;</button>
     <figure class="lightbox-figure">
       <div class="lightbox-stage">
         <img id="lightbox-img" alt="">
       </div>
-      <figcaption>
+      <figcaption data-i18n="certs.24">
         <span class="lightbox-bar">
           <span class="lightbox-counter" id="lightbox-counter"></span>
           <span id="lightbox-caption"></span>
         </span>
-        <span class="lightbox-hint">← → 切换 · Esc 关闭</span>
+        <span class="lightbox-hint" data-i18n="certs.23">← → 切换 · Esc 关闭</span>
       </figcaption>
     </figure>
-    <button class="lightbox-nav lightbox-next" type="button" aria-label="下一张">&#8250;</button>
+    <button class="lightbox-nav lightbox-next" type="button"  data-i18n-aria="certs.aria5" aria-label="下一张">&#8250;</button>
   </div>
 
+  <script src="js/i18n-en.js"></script>
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

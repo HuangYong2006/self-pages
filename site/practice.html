@@ -12,114 +12,119 @@
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-  <a class="skip-link" href="#main">跳到主要内容</a>
+  <a class="skip-link" href="#main" data-i18n="practice.1">跳到主要内容</a>
 
   <div class="progress" id="progress" aria-hidden="true"></div>
 
   <header class="site-header" id="site-header">
-    <nav class="nav container" aria-label="主导航">
-      <a class="brand" href="index.html">
+    <nav class="nav container"  data-i18n-aria="practice.aria1" aria-label="主导航">
+      <a class="brand" href="index.html" data-i18n="practice.3">
         <span class="brand-seal" aria-hidden="true">永</span>
-        <span class="brand-name">黄永</span>
+        <span class="brand-name" data-i18n="practice.2">黄永</span>
         <span class="brand-sub">CDUT · APPLIED PHYSICS</span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="展开导航">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="nav-links">
-        <li><a href="index.html">首页</a></li>
-        <li><a href="research.html">科研经历</a></li>
-        <li><a href="projects.html">项目与作品</a></li>
-        <li><a href="practice.html" aria-current="page">社会实践</a></li>
-        <li><a href="certs.html">证书与获奖</a></li>
-        <li><a href="contact.html">联系</a></li>
+        <li data-i18n="practice.5"><a href="index.html" data-i18n="practice.4">首页</a></li>
+        <li data-i18n="practice.7"><a href="research.html" data-i18n="practice.6">科研经历</a></li>
+        <li data-i18n="practice.9"><a href="projects.html" data-i18n="practice.8">项目与作品</a></li>
+        <li data-i18n="practice.11"><a href="practice.html" aria-current="page" data-i18n="practice.10">社会实践</a></li>
+        <li data-i18n="practice.13"><a href="notes.html" data-i18n="practice.12">随笔</a></li>
+        <li data-i18n="practice.15"><a href="certs.html" data-i18n="practice.14">证书与获奖</a></li>
+        <li data-i18n="practice.17"><a href="contact.html" data-i18n="practice.16">联系</a></li>
       </ul>
+    <div class="lang-switch nav-lang" id="lang-switch" role="group" aria-label="Language / 语言">
+        <button type="button" data-lang="zh" aria-pressed="true">中文</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
     </nav>
   </header>
 
   <main id="main" class="container">
     <section class="card page-head">
       <p class="eyebrow" data-reveal>Social Practice</p>
-      <h1 data-reveal data-delay="60">社会实践</h1>
-      <p class="lead" data-reveal data-delay="140">把专业所学带到乡野与田间：一次乡村科普助学，一次地热农业调研。照片来自团队公开推文与调研记录，点击可放大。</p>
+      <h1 data-reveal data-delay="60" data-i18n="practice.18">社会实践</h1>
+      <p class="lead" data-reveal data-delay="140" data-i18n="practice.19">把专业所学带到乡野与田间：一次乡村科普助学，一次地热农业调研。照片来自团队公开推文与调研记录，点击可放大。</p>
       <div class="page-head-rule draw" data-reveal data-delay="200" aria-hidden="true"></div>
     </section>
 
     <section class="card" id="xx2026">
       <div class="sec-head" data-reveal>
         <div>
-          <span class="sec-kicker">2026 · 三下乡</span>
-          <h2>格物追光 筑梦兴乡</h2>
+          <span class="sec-kicker" data-i18n="practice.20">2026 · 三下乡</span>
+          <h2 data-i18n="practice.21">格物追光 筑梦兴乡</h2>
         </div>
-        <span class="muted">物理学院实践团</span>
+        <span class="muted" data-i18n="practice.22">物理学院实践团</span>
       </div>
 
       <article class="practice-card" data-reveal data-delay="60">
         <button class="practice-cover-wrap" type="button" data-lightbox data-group="xx2026"
           data-full="assets/practice/xx-group.webp"
-          data-caption="科普课堂结尾：孩子们举着自己的作品合影（官塘新村）"
-          aria-label="放大查看：科普课堂合影">
-          <img class="practice-cover" src="assets/practice/xx-group.webp" alt="乡村科普课堂孩子们举手合影" loading="lazy" decoding="async">
+           data-i18n-cap="practice.cap3" data-caption="科普课堂结尾：孩子们举着自己的作品合影（官塘新村）"
+           data-i18n-aria="practice.aria2" aria-label="放大查看：科普课堂合影">
+          <img class="practice-cover" src="assets/practice/xx-group.webp"  data-i18n-alt="practice.alt4" alt="乡村科普课堂孩子们举手合影" loading="lazy" decoding="async">
         </button>
         <div>
-          <h3 class="item-title">格物追光赴乡野，青春实干助振兴</h3>
+          <h3 class="item-title" data-i18n="practice.23">格物追光赴乡野，青春实干助振兴</h3>
           <div class="practice-meta">
             <span>2026-07-19 → 07-26</span>
-            <span>天府新区 · 官塘新村</span>
-            <span>乡村助学 + 科普志愿服务</span>
+            <span data-i18n="practice.24">天府新区 · 官塘新村</span>
+            <span data-i18n="practice.25">乡村助学 + 科普志愿服务</span>
           </div>
-          <p class="entry-text">实践团走进天府新区官塘新村，开展为期一周的乡村助学与科普志愿服务：前期与村对接共建长效实践基地，服务期间同步开设暑期课业辅导课堂与特色物理科普实操课，把高校科教资源送到乡村一线。</p>
+          <p class="entry-text" data-i18n="practice.26">实践团走进天府新区官塘新村，开展为期一周的乡村助学与科普志愿服务：前期与村对接共建长效实践基地，服务期间同步开设暑期课业辅导课堂与特色物理科普实操课，把高校科教资源送到乡村一线。</p>
           <ul class="practice-points">
-            <li><strong>深耕共建阵地：</strong>带队教师与学生骨干先赴村委会座谈，摸排暑期托管难、课业辅导缺失、科学启蒙资源匮乏等问题；校村双方完成社会实践基地授牌共建。</li>
-            <li><strong>助学课堂：</strong>志愿者分学科陪伴孩子完成暑期作业，语文、数学、英语难点逐一讲解，缓解村民暑期育儿看管压力。</li>
-            <li><strong>趣味实验：</strong>平衡纸条蜻蜓理解重心平衡；橡皮筋简易吉他感受振动发声；水果电池点亮光能；激光束观测丁达尔效应；白醋与小苏打产气、色素毛细爬升认识反应与渗透。</li>
-            <li><strong>教学模式：</strong>“示范演示—分组实操—生活引申”，结合林间晨光、云雾光路、植物吸水等身边场景解读理论，避开枯燥公式。</li>
+            <li data-i18n="practice.27"><strong>深耕共建阵地：</strong>带队教师与学生骨干先赴村委会座谈，摸排暑期托管难、课业辅导缺失、科学启蒙资源匮乏等问题；校村双方完成社会实践基地授牌共建。</li>
+            <li data-i18n="practice.28"><strong>助学课堂：</strong>志愿者分学科陪伴孩子完成暑期作业，语文、数学、英语难点逐一讲解，缓解村民暑期育儿看管压力。</li>
+            <li data-i18n="practice.29"><strong>趣味实验：</strong>平衡纸条蜻蜓理解重心平衡；橡皮筋简易吉他感受振动发声；水果电池点亮光能；激光束观测丁达尔效应；白醋与小苏打产气、色素毛细爬升认识反应与渗透。</li>
+            <li data-i18n="practice.30"><strong>教学模式：</strong>“示范演示—分组实操—生活引申”，结合林间晨光、云雾光路、植物吸水等身边场景解读理论，避开枯燥公式。</li>
           </ul>
           <div class="tag-row">
-            <span class="tag">校地共建</span>
-            <span class="tag">科普助学</span>
-            <span class="tag">应用物理学</span>
-            <span class="tag">志愿服务</span>
+            <span class="tag" data-i18n="practice.31">校地共建</span>
+            <span class="tag" data-i18n="practice.32">科普助学</span>
+            <span class="tag" data-i18n="practice.33">应用物理学</span>
+            <span class="tag" data-i18n="practice.34">志愿服务</span>
           </div>
         </div>
       </article>
 
       <div class="photo-grid" data-reveal data-delay="120">
         <button class="fig" type="button" data-lightbox data-group="xx2026"
-          data-full="assets/practice/xx-banner.webp" data-caption="实践团横幅下的科普互动现场"
-          aria-label="放大查看：横幅下的科普互动">
-          <img src="assets/practice/xx-banner.webp" alt="三下乡横幅下的科普互动" loading="lazy" decoding="async">
-          <span class="fig-cap">科普互动现场</span>
+          data-full="assets/practice/xx-banner.webp"  data-i18n-cap="practice.cap6" data-caption="实践团横幅下的科普互动现场"
+           data-i18n-aria="practice.aria5" aria-label="放大查看：横幅下的科普互动" data-i18n="practice.36">
+          <img src="assets/practice/xx-banner.webp"  data-i18n-alt="practice.alt7" alt="三下乡横幅下的科普互动" loading="lazy" decoding="async">
+          <span class="fig-cap" data-i18n="practice.35">科普互动现场</span>
         </button>
         <button class="fig" type="button" data-lightbox data-group="xx2026"
-          data-full="assets/practice/xx-tutor.webp" data-caption="助学课堂：志愿者陪伴孩子完成暑期作业"
-          aria-label="放大查看：助学课堂">
-          <img src="assets/practice/xx-tutor.webp" alt="志愿者辅导孩子写作业" loading="lazy" decoding="async">
-          <span class="fig-cap">助学课堂</span>
+          data-full="assets/practice/xx-tutor.webp"  data-i18n-cap="practice.cap9" data-caption="助学课堂：志愿者陪伴孩子完成暑期作业"
+           data-i18n-aria="practice.aria8" aria-label="放大查看：助学课堂" data-i18n="practice.38">
+          <img src="assets/practice/xx-tutor.webp"  data-i18n-alt="practice.alt10" alt="志愿者辅导孩子写作业" loading="lazy" decoding="async">
+          <span class="fig-cap" data-i18n="practice.37">助学课堂</span>
         </button>
         <button class="fig" type="button" data-lightbox data-group="xx2026"
-          data-full="assets/practice/xx-craft.webp" data-caption="平衡纸条蜻蜓：直观理解重心平衡原理"
-          aria-label="放大查看：平衡蜻蜓手工">
-          <img src="assets/practice/xx-craft.webp" alt="孩子制作平衡纸条蜻蜓" loading="lazy" decoding="async">
-          <span class="fig-cap">平衡纸条蜻蜓</span>
+          data-full="assets/practice/xx-craft.webp"  data-i18n-cap="practice.cap12" data-caption="平衡纸条蜻蜓：直观理解重心平衡原理"
+           data-i18n-aria="practice.aria11" aria-label="放大查看：平衡蜻蜓手工" data-i18n="practice.40">
+          <img src="assets/practice/xx-craft.webp"  data-i18n-alt="practice.alt13" alt="孩子制作平衡纸条蜻蜓" loading="lazy" decoding="async">
+          <span class="fig-cap" data-i18n="practice.39">平衡纸条蜻蜓</span>
         </button>
         <button class="fig" type="button" data-lightbox data-group="xx2026"
-          data-full="assets/practice/xx-battery.webp" data-caption="水果电池实验：观察光能亮起"
-          aria-label="放大查看：水果电池实验">
-          <img src="assets/practice/xx-battery.webp" alt="志愿者带孩子做水果电池实验" loading="lazy" decoding="async">
-          <span class="fig-cap">水果电池</span>
+          data-full="assets/practice/xx-battery.webp"  data-i18n-cap="practice.cap15" data-caption="水果电池实验：观察光能亮起"
+           data-i18n-aria="practice.aria14" aria-label="放大查看：水果电池实验" data-i18n="practice.42">
+          <img src="assets/practice/xx-battery.webp"  data-i18n-alt="practice.alt16" alt="志愿者带孩子做水果电池实验" loading="lazy" decoding="async">
+          <span class="fig-cap" data-i18n="practice.41">水果电池</span>
         </button>
         <button class="fig" type="button" data-lightbox data-group="xx2026"
-          data-full="assets/practice/xx-capillary.webp" data-caption="色素毛细爬升：认识渗透现象"
-          aria-label="放大查看：毛细爬升实验">
-          <img src="assets/practice/xx-capillary.webp" alt="色素毛细爬升实验" loading="lazy" decoding="async">
-          <span class="fig-cap">色素毛细爬升</span>
+          data-full="assets/practice/xx-capillary.webp"  data-i18n-cap="practice.cap18" data-caption="色素毛细爬升：认识渗透现象"
+           data-i18n-aria="practice.aria17" aria-label="放大查看：毛细爬升实验" data-i18n="practice.44">
+          <img src="assets/practice/xx-capillary.webp"  data-i18n-alt="practice.alt19" alt="色素毛细爬升实验" loading="lazy" decoding="async">
+          <span class="fig-cap" data-i18n="practice.43">色素毛细爬升</span>
         </button>
         <button class="fig" type="button" data-lightbox data-group="xx2026"
-          data-full="assets/practice/xx-group.webp" data-caption="科普课堂结尾：孩子们举着自己的作品合影"
-          aria-label="放大查看：课堂合影">
-          <img src="assets/practice/xx-group.webp" alt="孩子们举着作品合影" loading="lazy" decoding="async">
-          <span class="fig-cap">课堂合影</span>
+          data-full="assets/practice/xx-group.webp"  data-i18n-cap="practice.cap21" data-caption="科普课堂结尾：孩子们举着自己的作品合影"
+           data-i18n-aria="practice.aria20" aria-label="放大查看：课堂合影" data-i18n="practice.46">
+          <img src="assets/practice/xx-group.webp"  data-i18n-alt="practice.alt22" alt="孩子们举着作品合影" loading="lazy" decoding="async">
+          <span class="fig-cap" data-i18n="practice.45">课堂合影</span>
         </button>
       </div>
     </section>
@@ -127,85 +132,85 @@
     <section class="card" id="dire2025">
       <div class="sec-head" data-reveal>
         <div>
-          <span class="sec-kicker">2025 · 专题调研</span>
-          <h2>青春逐能 · 遂宁地热农业</h2>
+          <span class="sec-kicker" data-i18n="practice.47">2025 · 专题调研</span>
+          <h2 data-i18n="practice.48">青春逐能 · 遂宁地热农业</h2>
         </div>
-        <span class="muted">废弃气井变身乡村振兴“能量源”</span>
+        <span class="muted" data-i18n="practice.49">废弃气井变身乡村振兴“能量源”</span>
       </div>
 
       <article class="practice-card" data-reveal data-delay="60">
         <button class="practice-cover-wrap" type="button" data-lightbox data-group="dire2025"
           data-full="assets/practice/dire-well.webp"
-          data-caption="磨溪 X210 井：西南油气田产水最多、温度最高的排水井"
-          aria-label="放大查看：磨溪 X210 井">
-          <img class="practice-cover" src="assets/practice/dire-well.webp" alt="磨溪 X210 井场地与科普展板" loading="lazy" decoding="async">
+           data-i18n-cap="practice.cap24" data-caption="磨溪 X210 井：西南油气田产水最多、温度最高的排水井"
+           data-i18n-aria="practice.aria23" aria-label="放大查看：磨溪 X210 井">
+          <img class="practice-cover" src="assets/practice/dire-well.webp"  data-i18n-alt="practice.alt25" alt="磨溪 X210 井场地与科普展板" loading="lazy" decoding="async">
         </button>
         <div>
-          <h3 class="item-title">探访遂宁地热农业：废弃气井变身“能量源”</h3>
+          <h3 class="item-title" data-i18n="practice.50">探访遂宁地热农业：废弃气井变身“能量源”</h3>
           <div class="practice-meta">
             <span>2025-07-28 → 07-30</span>
-            <span>遂宁 · 安居区三家镇</span>
-            <span>地热资源开发利用调研</span>
+            <span data-i18n="practice.51">遂宁 · 安居区三家镇</span>
+            <span data-i18n="practice.52">地热资源开发利用调研</span>
           </div>
-          <p class="entry-text">为深入挖掘地热资源潜力、探索乡村振兴新路径，成都理工大学“青春逐能”社会实践团队前往遂宁市安居区三家镇，开展地热资源开发利用专题调研。</p>
+          <p class="entry-text" data-i18n="practice.53">为深入挖掘地热资源潜力、探索乡村振兴新路径，成都理工大学“青春逐能”社会实践团队前往遂宁市安居区三家镇，开展地热资源开发利用专题调研。</p>
           <ul class="practice-points">
-            <li><strong>磨溪 X210 井：</strong>经学校专家团队论证，出井水年供热量折算约 2022 吨标准煤；安居区围绕该井打造全国首个低碳地热现代农业产业园区，以“发电—供热—种养”三级利用链高效用能。</li>
-            <li><strong>安叁农机合作社：</strong>农业农村部认定的国家级农机合作社，依托地热建成烘干中心，实现育秧、烘干等环节的机械化与智能化。</li>
-            <li><strong>三家大米现代农业园区：</strong>依托地下恒温地热水形成“育—种—烘—加—销”全链条闭环，以稻渔共生、稻油 / 稻菜轮作发展农文旅融合，年吸引游客 2 万人次。</li>
-            <li><strong>座谈走访：</strong>与安居区人大座谈了解梯级利用技术与“种养加循环 + 农文旅融合”模式，并深入长乐村走访入户；村民感慨“以前土地撂荒，现在家门口挣钱”。</li>
+            <li data-i18n="practice.54"><strong>磨溪 X210 井：</strong>经学校专家团队论证，出井水年供热量折算约 2022 吨标准煤；安居区围绕该井打造全国首个低碳地热现代农业产业园区，以“发电—供热—种养”三级利用链高效用能。</li>
+            <li data-i18n="practice.55"><strong>安叁农机合作社：</strong>农业农村部认定的国家级农机合作社，依托地热建成烘干中心，实现育秧、烘干等环节的机械化与智能化。</li>
+            <li data-i18n="practice.56"><strong>三家大米现代农业园区：</strong>依托地下恒温地热水形成“育—种—烘—加—销”全链条闭环，以稻渔共生、稻油 / 稻菜轮作发展农文旅融合，年吸引游客 2 万人次。</li>
+            <li data-i18n="practice.57"><strong>座谈走访：</strong>与安居区人大座谈了解梯级利用技术与“种养加循环 + 农文旅融合”模式，并深入长乐村走访入户；村民感慨“以前土地撂荒，现在家门口挣钱”。</li>
           </ul>
           <div class="tag-row">
-            <span class="tag">地热梯级利用</span>
-            <span class="tag">乡村振兴</span>
-            <span class="tag">低碳农业</span>
-            <span class="tag">田野调研</span>
+            <span class="tag" data-i18n="practice.58">地热梯级利用</span>
+            <span class="tag" data-i18n="practice.59">乡村振兴</span>
+            <span class="tag" data-i18n="practice.60">低碳农业</span>
+            <span class="tag" data-i18n="practice.61">田野调研</span>
           </div>
           <div class="mini-links">
-            <a class="mini-link" href="certs.html">相关荣誉：地热项目 · 优秀个人（2025-10）</a>
+            <a class="mini-link" href="certs.html" data-i18n="practice.62">相关荣誉：地热项目 · 优秀个人（2025-10）</a>
           </div>
         </div>
       </article>
 
       <div class="photo-grid" data-reveal data-delay="120">
         <button class="fig" type="button" data-lightbox data-group="dire2025"
-          data-full="assets/practice/dire-dry.webp" data-caption="安叁农机合作社：依托地热的烘干中心"
-          aria-label="放大查看：地热烘干中心">
-          <img src="assets/practice/dire-dry.webp" alt="合作社地热烘干中心内部" loading="lazy" decoding="async">
-          <span class="fig-cap">地热烘干中心</span>
+          data-full="assets/practice/dire-dry.webp"  data-i18n-cap="practice.cap27" data-caption="安叁农机合作社：依托地热的烘干中心"
+           data-i18n-aria="practice.aria26" aria-label="放大查看：地热烘干中心" data-i18n="practice.64">
+          <img src="assets/practice/dire-dry.webp"  data-i18n-alt="practice.alt28" alt="合作社地热烘干中心内部" loading="lazy" decoding="async">
+          <span class="fig-cap" data-i18n="practice.63">地热烘干中心</span>
         </button>
         <button class="fig" type="button" data-lightbox data-group="dire2025"
-          data-full="assets/practice/dire-field.webp" data-caption="三家大米现代农业园区：稻渔共生的田间场景"
-          aria-label="放大查看：园区稻田">
-          <img src="assets/practice/dire-field.webp" alt="现代农业园区稻田" loading="lazy" decoding="async">
-          <span class="fig-cap">园区稻田</span>
+          data-full="assets/practice/dire-field.webp"  data-i18n-cap="practice.cap30" data-caption="三家大米现代农业园区：稻渔共生的田间场景"
+           data-i18n-aria="practice.aria29" aria-label="放大查看：园区稻田" data-i18n="practice.66">
+          <img src="assets/practice/dire-field.webp"  data-i18n-alt="practice.alt31" alt="现代农业园区稻田" loading="lazy" decoding="async">
+          <span class="fig-cap" data-i18n="practice.65">园区稻田</span>
         </button>
         <button class="fig" type="button" data-lightbox data-group="dire2025"
-          data-full="assets/practice/dire-talk.webp" data-caption="与安居区人大座谈：了解地热梯级利用与园区模式"
-          aria-label="放大查看：座谈交流">
-          <img src="assets/practice/dire-talk.webp" alt="团队与地方干部座谈交流" loading="lazy" decoding="async">
-          <span class="fig-cap">座谈交流</span>
+          data-full="assets/practice/dire-talk.webp"  data-i18n-cap="practice.cap33" data-caption="与安居区人大座谈：了解地热梯级利用与园区模式"
+           data-i18n-aria="practice.aria32" aria-label="放大查看：座谈交流" data-i18n="practice.68">
+          <img src="assets/practice/dire-talk.webp"  data-i18n-alt="practice.alt34" alt="团队与地方干部座谈交流" loading="lazy" decoding="async">
+          <span class="fig-cap" data-i18n="practice.67">座谈交流</span>
         </button>
         <button class="fig" type="button" data-lightbox data-group="dire2025"
-          data-full="assets/practice/dire-visit.webp" data-caption="长乐村走访入户：与村民、村干部面对面交流"
-          aria-label="放大查看：走访入户">
-          <img src="assets/practice/dire-visit.webp" alt="团队在村民家中走访" loading="lazy" decoding="async">
-          <span class="fig-cap">走访入户</span>
+          data-full="assets/practice/dire-visit.webp"  data-i18n-cap="practice.cap36" data-caption="长乐村走访入户：与村民、村干部面对面交流"
+           data-i18n-aria="practice.aria35" aria-label="放大查看：走访入户" data-i18n="practice.70">
+          <img src="assets/practice/dire-visit.webp"  data-i18n-alt="practice.alt37" alt="团队在村民家中走访" loading="lazy" decoding="async">
+          <span class="fig-cap" data-i18n="practice.69">走访入户</span>
         </button>
         <button class="fig" type="button" data-lightbox data-group="dire2025"
-          data-full="assets/practice/dire-team.webp" data-caption="实践团在安居区粮油现代农业园区政务服务中心合影"
-          aria-label="放大查看：实践团合影">
-          <img src="assets/practice/dire-team.webp" alt="青春逐能实践团合影" loading="lazy" decoding="async">
-          <span class="fig-cap">实践团合影</span>
+          data-full="assets/practice/dire-team.webp"  data-i18n-cap="practice.cap39" data-caption="实践团在安居区粮油现代农业园区政务服务中心合影"
+           data-i18n-aria="practice.aria38" aria-label="放大查看：实践团合影" data-i18n="practice.72">
+          <img src="assets/practice/dire-team.webp"  data-i18n-alt="practice.alt40" alt="青春逐能实践团合影" loading="lazy" decoding="async">
+          <span class="fig-cap" data-i18n="practice.71">实践团合影</span>
         </button>
         <button class="fig" type="button" data-lightbox data-group="dire2025"
-          data-full="assets/practice/dire-well.webp" data-caption="磨溪 X210 井场地与地热科普展板"
-          aria-label="放大查看：X210 井场地">
-          <img src="assets/practice/dire-well.webp" alt="磨溪 X210 井场地" loading="lazy" decoding="async">
-          <span class="fig-cap">磨溪 X210 井</span>
+          data-full="assets/practice/dire-well.webp"  data-i18n-cap="practice.cap42" data-caption="磨溪 X210 井场地与地热科普展板"
+           data-i18n-aria="practice.aria41" aria-label="放大查看：X210 井场地" data-i18n="practice.74">
+          <img src="assets/practice/dire-well.webp"  data-i18n-alt="practice.alt43" alt="磨溪 X210 井场地" loading="lazy" decoding="async">
+          <span class="fig-cap" data-i18n="practice.73">磨溪 X210 井</span>
         </button>
       </div>
 
-      <p class="contact-note practice-note" data-reveal data-delay="160">
+      <p class="contact-note practice-note" data-reveal data-delay="160" data-i18n="practice.75">
         <strong>说明：</strong>本页内容整理自团队公开推文与调研记录，仅用于个人实践经历展示；涉及的地方单位与人员姓名以公开报道为准，不包含任何个人联系方式。
       </p>
     </section>
@@ -213,30 +218,32 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span id="year">2026</span> 黄永 · 成都理工大学物理学院</p>
-      <p class="footer-note">纯静态页面 · 不收集任何访问数据</p>
-      <button class="to-top" type="button" id="to-top">回到顶部<span class="arw" aria-hidden="true">↑</span></button>
+      <p data-i18n="practice.76">© <span id="year">2026</span> 黄永 · 成都理工大学物理学院</p>
+      <p class="footer-note" data-i18n="practice.77">纯静态页面 · 不收集任何访问数据</p>
+      <button class="to-top" type="button" id="to-top" data-i18n="practice.78">回到顶部<span class="arw" aria-hidden="true">↑</span></button>
     </div>
   </footer>
 
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片大图" hidden>
-    <button class="lightbox-close" type="button" aria-label="关闭">&times;</button>
-    <button class="lightbox-nav lightbox-prev" type="button" aria-label="上一张">&#8249;</button>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true"  data-i18n-aria="practice.aria44" aria-label="图片大图" hidden>
+    <button class="lightbox-close" type="button"  data-i18n-aria="practice.aria45" aria-label="关闭">&times;</button>
+    <button class="lightbox-nav lightbox-prev" type="button"  data-i18n-aria="practice.aria46" aria-label="上一张">&#8249;</button>
     <figure class="lightbox-figure">
       <div class="lightbox-stage">
         <img id="lightbox-img" alt="">
       </div>
-      <figcaption>
+      <figcaption data-i18n="practice.80">
         <span class="lightbox-bar">
           <span class="lightbox-counter" id="lightbox-counter"></span>
           <span id="lightbox-caption"></span>
         </span>
-        <span class="lightbox-hint">← → 切换 · Esc 关闭</span>
+        <span class="lightbox-hint" data-i18n="practice.79">← → 切换 · Esc 关闭</span>
       </figcaption>
     </figure>
-    <button class="lightbox-nav lightbox-next" type="button" aria-label="下一张">&#8250;</button>
+    <button class="lightbox-nav lightbox-next" type="button"  data-i18n-aria="practice.aria47" aria-label="下一张">&#8250;</button>
   </div>
 
+  <script src="js/i18n-en.js"></script>
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

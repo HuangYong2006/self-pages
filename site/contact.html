@@ -12,42 +12,47 @@
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-  <a class="skip-link" href="#main">跳到主要内容</a>
+  <a class="skip-link" href="#main" data-i18n="contact.1">跳到主要内容</a>
 
   <div class="progress" id="progress" aria-hidden="true"></div>
 
   <header class="site-header" id="site-header">
-    <nav class="nav container" aria-label="主导航">
-      <a class="brand" href="index.html">
+    <nav class="nav container"  data-i18n-aria="contact.aria1" aria-label="主导航">
+      <a class="brand" href="index.html" data-i18n="contact.3">
         <span class="brand-seal" aria-hidden="true">永</span>
-        <span class="brand-name">黄永</span>
+        <span class="brand-name" data-i18n="contact.2">黄永</span>
         <span class="brand-sub">CDUT · APPLIED PHYSICS</span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="展开导航">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="nav-links">
-        <li><a href="index.html">首页</a></li>
-        <li><a href="research.html">科研经历</a></li>
-        <li><a href="projects.html">项目与作品</a></li>
-        <li><a href="practice.html">社会实践</a></li>
-        <li><a href="certs.html">证书与获奖</a></li>
-        <li><a href="contact.html" aria-current="page">联系</a></li>
+        <li data-i18n="contact.5"><a href="index.html" data-i18n="contact.4">首页</a></li>
+        <li data-i18n="contact.7"><a href="research.html" data-i18n="contact.6">科研经历</a></li>
+        <li data-i18n="contact.9"><a href="projects.html" data-i18n="contact.8">项目与作品</a></li>
+        <li data-i18n="contact.11"><a href="practice.html" data-i18n="contact.10">社会实践</a></li>
+        <li data-i18n="contact.13"><a href="notes.html" data-i18n="contact.12">随笔</a></li>
+        <li data-i18n="contact.15"><a href="certs.html" data-i18n="contact.14">证书与获奖</a></li>
+        <li data-i18n="contact.17"><a href="contact.html" aria-current="page" data-i18n="contact.16">联系</a></li>
       </ul>
+    <div class="lang-switch nav-lang" id="lang-switch" role="group" aria-label="Language / 语言">
+        <button type="button" data-lang="zh" aria-pressed="true">中文</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
     </nav>
   </header>
 
   <main id="main" class="container">
     <section class="card page-head">
       <p class="eyebrow" data-reveal>Contact</p>
-      <h1 data-reveal data-delay="60">联系</h1>
-      <p class="lead" data-reveal data-delay="140">欢迎就科研合作、竞赛组队或技术交流与我联系，邮件通常会尽快回复。</p>
+      <h1 data-reveal data-delay="60" data-i18n="contact.18">联系</h1>
+      <p class="lead" data-reveal data-delay="140" data-i18n="contact.19">欢迎就科研合作、竞赛组队或技术交流与我联系，邮件通常会尽快回复。</p>
       <div class="page-head-rule draw" data-reveal data-delay="200" aria-hidden="true"></div>
     </section>
 
     <section class="card">
       <div class="contact-mail" data-reveal data-delay="240">
-        <p class="mail-label">邮箱 / Email</p>
+        <p class="mail-label" data-i18n="contact.20">邮箱 / Email</p>
         <div class="mail-row">
           <a class="mail-link" id="mail-link" href="mailto:huangyong@stu.cdut.edu.cn">huangyong@stu.cdut.edu.cn</a>
           <button class="copy-btn" type="button" id="copy-mail" data-mail="huangyong@stu.cdut.edu.cn">
@@ -59,7 +64,7 @@
           </button>
         </div>
         <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
-        <p class="contact-hint">来信请简要说明事由（科研合作 / 竞赛组队 / 技术交流），便于尽快回复。</p>
+        <p class="contact-hint" data-i18n="contact.21">来信请简要说明事由（科研合作 / 竞赛组队 / 技术交流），便于尽快回复。</p>
       </div>
 
       <div class="contact-ledger">
@@ -69,16 +74,16 @@
           <span class="arw" aria-hidden="true">→</span>
         </a>
         <div class="contact-row" data-reveal data-delay="360">
-          <span class="contact-key">学校</span>
-          <span class="contact-val">成都理工大学 · 物理学院</span>
+          <span class="contact-key" data-i18n="contact.22">学校</span>
+          <span class="contact-val" data-i18n="contact.23">成都理工大学 · 物理学院</span>
         </div>
         <div class="contact-row" data-reveal data-delay="420">
-          <span class="contact-key">专业</span>
-          <span class="contact-val">应用物理学 · 2024 级本科</span>
+          <span class="contact-key" data-i18n="contact.24">专业</span>
+          <span class="contact-val" data-i18n="contact.25">应用物理学 · 2024 级本科</span>
         </div>
       </div>
 
-      <p class="contact-note" data-reveal data-delay="480">
+      <p class="contact-note" data-reveal data-delay="480" data-i18n="contact.26">
         <strong>说明：</strong>本站不展示手机号、学号等个人敏感信息，也不提供作品安装包与接口资料。如需上述内容，请通过邮件联系。
       </p>
     </section>
@@ -86,12 +91,14 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span id="year">2026</span> 黄永 · 成都理工大学物理学院</p>
-      <p class="footer-note">纯静态页面 · 不收集任何访问数据</p>
-      <button class="to-top" type="button" id="to-top">回到顶部<span class="arw" aria-hidden="true">↑</span></button>
+      <p data-i18n="contact.27">© <span id="year">2026</span> 黄永 · 成都理工大学物理学院</p>
+      <p class="footer-note" data-i18n="contact.28">纯静态页面 · 不收集任何访问数据</p>
+      <button class="to-top" type="button" id="to-top" data-i18n="contact.29">回到顶部<span class="arw" aria-hidden="true">↑</span></button>
     </div>
   </footer>
 
+  <script src="js/i18n-en.js"></script>
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

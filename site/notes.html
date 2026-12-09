@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>随笔 · 黄永</title>
+  <meta name="description" content="黄永的科研与生活随笔，按日期倒序推送，中英双语。">
+  <meta name="author" content="黄永">
+  <meta name="theme-color" content="#f4f5f7">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="notes.1">跳到主要内容</a>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <nav class="nav container"  data-i18n-aria="notes.aria1" aria-label="主导航">
+      <a class="brand" href="index.html" data-i18n="notes.3">
+        <span class="brand-seal" aria-hidden="true">永</span>
+        <span class="brand-name" data-i18n="notes.2">黄永</span>
+        <span class="brand-sub">CDUT · APPLIED PHYSICS</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="展开导航">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li data-i18n="notes.5"><a href="index.html" data-i18n="notes.4">首页</a></li>
+        <li data-i18n="notes.7"><a href="research.html" data-i18n="notes.6">科研经历</a></li>
+        <li data-i18n="notes.9"><a href="projects.html" data-i18n="notes.8">项目与作品</a></li>
+        <li data-i18n="notes.11"><a href="practice.html" data-i18n="notes.10">社会实践</a></li>
+        <li data-i18n="notes.13"><a href="notes.html" aria-current="page" data-i18n="notes.12">随笔</a></li>
+        <li data-i18n="notes.15"><a href="certs.html" data-i18n="notes.14">证书与获奖</a></li>
+        <li data-i18n="notes.17"><a href="contact.html" data-i18n="notes.16">联系</a></li>
+      </ul>
+    <div class="lang-switch nav-lang" id="lang-switch" role="group" aria-label="Language / 语言">
+        <button type="button" data-lang="zh" aria-pressed="true">中文</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    <section class="card page-head notes-head">
+      <div class="notes-head-top">
+        <div>
+          <p class="eyebrow" id="notes-kicker" data-reveal>Notes · 随笔</p>
+          <h1 id="notes-h1" data-reveal data-delay="60">随笔</h1>
+        </div>
+      </div>
+      <p class="lead" id="notes-lead" data-reveal data-delay="140">科研与生活的即时记录，按日期倒序推送。每篇均提供中英双语，点击右上角切换。</p>
+      <p class="cert-count" id="notes-count" aria-live="polite" data-reveal data-delay="180"></p>
+      <div class="page-head-rule draw" data-reveal data-delay="200" aria-hidden="true"></div>
+    </section>
+
+    <section class="feed-wrap"  data-i18n-aria="notes.aria2" aria-label="随笔列表">
+      <div class="feed" id="feed"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="notes.18">© <span id="year">2026</span> 黄永 · 成都理工大学物理学院</p>
+      <p class="footer-note" data-i18n="notes.19">纯静态页面 · 不收集任何访问数据 · <a href="admin.html" id="notes-admin" rel="nofollow">管理入口</a></p>
+      <button class="to-top" type="button" id="to-top" data-i18n="notes.20">回到顶部<span class="arw" aria-hidden="true">↑</span></button>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true"  data-i18n-aria="notes.aria3" aria-label="随笔配图大图" hidden>
+    <button class="lightbox-close" type="button"  data-i18n-aria="notes.aria4" aria-label="关闭">&times;</button>
+    <button class="lightbox-nav lightbox-prev" type="button"  data-i18n-aria="notes.aria5" aria-label="上一张">&#8249;</button>
+    <figure class="lightbox-figure">
+      <div class="lightbox-stage">
+        <img id="lightbox-img" alt="">
+      </div>
+      <figcaption data-i18n="notes.22">
+        <span class="lightbox-bar">
+          <span class="lightbox-counter" id="lightbox-counter"></span>
+          <span id="lightbox-caption"></span>
+        </span>
+        <span class="lightbox-hint" data-i18n="notes.21">← → 切换 · Esc 关闭</span>
+      </figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" type="button"  data-i18n-aria="notes.aria6" aria-label="下一张">&#8250;</button>
+  </div>
+
+  <script src="js/i18n-en.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/notes.js"></script>
+</body>
+</html>

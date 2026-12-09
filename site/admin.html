@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>随笔管理 · 黄永</title>
+  <meta name="theme-color" content="#f4f5f7">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="admin-body">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="管理导航">
+      <a class="brand" href="index.html">
+        <span class="brand-seal" aria-hidden="true">永</span>
+        <span class="brand-name">黄永</span>
+        <span class="brand-sub">NOTES ADMIN</span>
+      </a>
+      <ul class="nav-links admin-nav-links" id="nav-links">
+        <li><a href="notes.html">查看随笔页</a></li>
+        <li><a href="index.html">返回首页</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="container admin-main">
+
+    <!-- 登录 -->
+    <section class="card login-card" id="login-view">
+      <p class="eyebrow">Notes Admin</p>
+      <h1>随笔管理</h1>
+      <p class="lead">使用 GitHub 细粒度访问令牌（fine-grained PAT）登录。令牌只保存在本机浏览器中，不会写入仓库、不会发送给任何第三方；发布即向 <code>HuangYong2006/self-pages</code> 提交一次 commit，触发自动部署。</p>
+      <div class="field">
+        <label for="token-input">访问令牌</label>
+        <input type="password" id="token-input" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
+      </div>
+      <div class="login-actions">
+        <button class="pill-link solid" type="button" id="login-btn">验证并进入</button>
+        <p class="login-msg" id="login-msg" role="status"></p>
+      </div>
+      <details class="token-help">
+        <summary>如何创建令牌？</summary>
+        <ol>
+          <li>打开 GitHub → Settings → Developer settings → <strong>Fine-grained tokens</strong> → Generate new token。</li>
+          <li>Repository access 选择 <strong>Only select repositories</strong>，仅勾选 <code>self-pages</code>。</li>
+          <li>Permissions → Repository permissions → <strong>Contents: Read and write</strong>（其余保持 No access）。</li>
+          <li>设置有效期后生成，把 <code>github_pat_</code> 开头的字符串粘贴到上方。</li>
+        </ol>
+        <p class="privacy-note">上传前请自查图片：身份证号、证书编号、二维码、手机号、学号等必须先打码；仓库是公开的，提交历史可被检索。</p>
+      </details>
+    </section>
+
+    <!-- 工作台 -->
+    <section id="work-view" hidden>
+      <div class="admin-bar card">
+        <div class="admin-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="admin-status">已连接 self-pages · main</span>
+        </div>
+        <div class="admin-bar-actions">
+          <button class="pill-link solid" type="button" id="btn-new">＋ 新随笔</button>
+          <button class="pill-link" type="button" id="btn-refresh">刷新</button>
+          <button class="pill-link" type="button" id="btn-logout">退出登录</button>
+        </div>
+      </div>
+
+      <div class="admin-grid">
+        <aside class="card list-panel" aria-label="随笔列表">
+          <h2 class="panel-title">已发布 <span class="panel-count" id="list-count"></span></h2>
+          <ul class="note-list" id="note-list"></ul>
+        </aside>
+
+        <section class="card editor-panel" aria-label="随笔编辑">
+          <div class="editor-head">
+            <h2 class="panel-title" id="editor-title">新随笔</h2>
+            <div class="editor-mode" role="group" aria-label="编辑或预览">
+              <button type="button" data-mode="edit" class="is-on" aria-pressed="true">编辑</button>
+              <button type="button" data-mode="preview" aria-pressed="false">预览</button>
+            </div>
+          </div>
+
+          <div id="edit-pane">
+            <div class="field-row">
+              <div class="field">
+                <label for="ed-date">日期</label>
+                <input type="date" id="ed-date">
+              </div>
+              <div class="field">
+                <label for="ed-tags-zh">标签（中文，逗号分隔）</label>
+                <input type="text" id="ed-tags-zh" placeholder="科研, 莫尔超晶格">
+              </div>
+              <div class="field">
+                <label for="ed-tags-en">标签（英文）</label>
+                <input type="text" id="ed-tags-en" placeholder="research, moiré">
+              </div>
+            </div>
+            <div class="field-row two">
+              <div class="field">
+                <label for="ed-title-zh">标题 · 中文</label>
+                <input type="text" id="ed-title-zh" placeholder="例：莫尔仿真收口">
+              </div>
+              <div class="field">
+                <label for="ed-title-en">标题 · English</label>
+                <input type="text" id="ed-title-en" placeholder="e.g. Closing the moiré loop">
+              </div>
+            </div>
+            <div class="field-row two">
+              <div class="field">
+                <label for="ed-body-zh">正文 · 中文</label>
+                <textarea id="ed-body-zh" rows="9" placeholder="空行分段；「- 」开头为列表；「> 」开头为引用；**文字** 加粗。"></textarea>
+              </div>
+              <div class="field">
+                <label for="ed-body-en">正文 · English</label>
+                <textarea id="ed-body-en" rows="9" placeholder="Blank line = paragraph; &quot;- &quot; = list; &quot;&gt; &quot; = quote; **text** = bold."></textarea>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>配图（自动压缩为 WebP，最长边 1600px）</label>
+              <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="点击或拖拽上传图片">
+                <span class="dz-icon" aria-hidden="true">⇪</span>
+                <span>点击选择或拖拽图片到此处 · 支持 JPG / PNG / WebP</span>
+                <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp" multiple hidden>
+              </div>
+              <ul class="img-list" id="img-list"></ul>
+              <p class="privacy-note">上传前请确认图片不含身份证号、证书编号、二维码、手机号、学号等隐私信息。</p>
+            </div>
+          </div>
+
+          <div id="preview-pane" hidden>
+            <div class="preview-bar">
+              <span class="preview-label">前台效果预览</span>
+              <div class="lang-switch small" id="preview-lang" role="group" aria-label="预览语言">
+                <button type="button" data-lang="zh" class="is-on" aria-pressed="true">中文</button>
+                <button type="button" data-lang="en" aria-pressed="false">EN</button>
+              </div>
+            </div>
+            <div class="preview-scroll">
+              <article class="note-card preview-card" id="preview-content"></article>
+            </div>
+          </div>
+
+          <div class="editor-actions">
+            <button class="pill-link solid" type="button" id="btn-publish">发布到网站</button>
+            <button class="pill-link" type="button" id="btn-cancel">清空 / 取消编辑</button>
+            <span class="editor-hint" id="editor-hint">发布后约 1 分钟自动上线</span>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> 黄永 · 随笔管理（仅站长使用）</p>
+      <p class="footer-note">令牌仅存于本机浏览器 · 内容经 GitHub 提交发布</p>
+    </div>
+  </footer>
+
+  <!-- 发布进度 -->
+  <div class="modal-scrim" id="publish-overlay" hidden>
+    <div class="modal publish-modal" role="dialog" aria-modal="true" aria-label="发布进度">
+      <h3>正在发布…</h3>
+      <ol class="pub-steps" id="pub-steps">
+        <li data-step="ref">读取远端最新提交</li>
+        <li data-step="blobs">上传图片与数据</li>
+        <li data-step="tree">构建提交树</li>
+        <li data-step="push">更新 main 分支</li>
+      </ol>
+      <p class="pub-note" id="pub-note">请勿关闭页面。</p>
+    </div>
+  </div>
+
+  <!-- 通用确认 -->
+  <div class="modal-scrim" id="modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <h3 id="modal-title"></h3>
+      <p id="modal-body"></p>
+      <div class="modal-actions">
+        <button class="pill-link" type="button" id="modal-cancel">取消</button>
+        <button class="pill-link solid danger" type="button" id="modal-ok">确认</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-stack" id="toast-stack" aria-live="polite"></div>
+
+  <script src="js/notes.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

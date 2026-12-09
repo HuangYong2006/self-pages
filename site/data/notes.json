@@ -1,0 +1,112 @@
+{
+  "updated": "2026-12-09",
+  "notes": [
+    {
+      "id": "2026-12-07-moire",
+      "date": "2026-12-07",
+      "title": {
+        "zh": "莫尔 PBLC 仿真收口：把论证留给近场",
+        "en": "Closing the moiré PBLC loop: let the near field carry the argument"
+      },
+      "body": {
+        "zh": "今晚把复制对照跑完：60° 傅里叶面的五个离轴单元，用标量副本、旋转副本与 Jones 副本逐单元拟合，Stokes RMS 都能压到很低。远场阵列其实可以被「均匀偏振变换后的副本」解释，不算新物理。\n\n真正站得住的是无 q 波片的毫米近场：1° 扭角、1.20 mm 处 22 个跨网格匹配的单位拓扑荷（19 正 3 负），1.50 mm 处 19 个。投稿的论证主线就此收口到近场生成，q 板整周旋转只作为机制核验的配角。\n\n- 下一步：按投稿优先级补实验核验\n- 目标期刊：Laser & Photonics Reviews",
+        "en": "Finished the replica controls tonight: the five off-axis units in the 60° Fourier plane can each be fitted by scalar, rotated and Jones replicas with very low Stokes RMS. The far-field array is explainable as replicas after a uniform polarization transform — not new physics.\n\nWhat actually stands is the millimetre near field without a q-plate: 22 grid-matched unit topological charges (19 positive, 3 negative) at 1.20 mm for a 1° twist, and 19 at 1.50 mm. The manuscript's argument now closes on near-field generation; the full-turn q-plate rotation stays a supporting mechanism check.\n\n- Next: experimental verification in submission priority order\n- Target journal: Laser & Photonics Reviews"
+      },
+      "tags": {
+        "zh": ["拓扑光子学", "几何相位", "仿真日志"],
+        "en": ["Topological photonics", "Geometric phase", "Sim log"]
+      },
+      "images": [
+        {
+          "src": "assets/research/moire-nearfield.webp",
+          "alt": {
+            "zh": "无 q 波片双层 1° 扭角的近场全局 Stokes 与闭合核心（仿真）",
+            "en": "Near-field global Stokes maps and closed cores of the q-plate-free 1° twisted bilayer (simulation)"
+          }
+        },
+        {
+          "src": "assets/research/moire-replica.webp",
+          "alt": {
+            "zh": "60° 五个离轴单元的标量 / 旋转 / Jones 副本 Stokes RMS 对照（仿真）",
+            "en": "Stokes RMS comparison of scalar / rotated / Jones replicas for the five off-axis units at 60° (simulation)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-11-02-lcpg",
+      "date": "2026-11-02",
+      "title": {
+        "zh": "把 LCPG 逆向设计稿投出去了",
+        "en": "The LCPG inverse-design manuscript is out"
+      },
+      "body": {
+        "zh": "Optica 旗下期刊，审稿中。梯度加 Hessian 的路线最终把宽带衍射效率推进到器件可用区间：厚度与光轴分布一起优化，±1% 工艺误差下仍留得住效率底。\n\n回看最值的不是优化器，而是把「误差响应」写进目标函数的那一刻。\n\n> 标称最优 ≠ 可用最优。",
+        "en": "Submitted to an Optica-family journal, now under review. The gradient-plus-Hessian route finally pushed broadband diffraction efficiency into the device-usable range: thickness and optic-axis profiles optimized together, with an efficiency floor that survives ±1% fabrication error.\n\nLooking back, the payoff was not the optimizer but the moment the error response entered the objective function.\n\n> Nominal optimum ≠ usable optimum."
+      },
+      "tags": {
+        "zh": ["计算光学", "逆向设计", "投稿记录"],
+        "en": ["Computational optics", "Inverse design", "Submission log"]
+      },
+      "images": [
+        {
+          "src": "assets/research/lcpg-maps.webp",
+          "alt": {
+            "zh": "PSO 与 RADI-LCPG 的宽带宽角转换效率及 ±1% 误差响应（论文图）",
+            "en": "Broadband wide-angle conversion efficiency of PSO vs RADI-LCPG with ±1% error response (paper figure)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-07-26-guantang",
+      "date": "2026-07-26",
+      "title": {
+        "zh": "官塘新村的最后一课",
+        "en": "The last lesson in Guantang New Village"
+      },
+      "body": {
+        "zh": "八天，把物理实验室搬进乡村小院：平衡纸条蜻蜓、橡皮筋吉他、水果电池、激光丁达尔、色素毛细爬升。最后一天授牌，社会实践基地落在村里，助学和科普有了长效的纽带。\n\n孩子问「激光为什么在水里看得见路」的那一刻，比任何论文接收邮件都让人确定自己为什么学物理。",
+        "en": "Eight days of moving the physics lab into a village courtyard: paper-strip balancing dragonflies, rubber-band guitars, fruit batteries, laser Tyndall beams, dye climbing by capillary action. On the last day the practice-base plaque was unveiled, giving the tutoring and science outreach a lasting anchor.\n\nThe moment a kid asked \"why can the laser show its path in water\" told me why I study physics more surely than any acceptance email."
+      },
+      "tags": {
+        "zh": ["三下乡", "科普", "实践手记"],
+        "en": ["Rural outreach", "Science popularization", "Field notes"]
+      },
+      "images": [
+        {
+          "src": "assets/practice/xx-banner.webp",
+          "alt": {
+            "zh": "物理学院“格物追光 筑梦兴乡”实践团在天府新区官塘新村",
+            "en": "The School of Physics practice team in Guantang New Village, Tianfu New Area"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2025-07-30-suining",
+      "date": "2025-07-30",
+      "title": {
+        "zh": "废弃气井的温度",
+        "en": "The temperature of an abandoned gas well"
+      },
+      "body": {
+        "zh": "磨溪 X210 井，出井水一年折算约 2022 吨标准煤。在安居区三家镇看到「发电—供热—种养」三级利用链把烘干中心和大米园区串成闭环，第一次直观感到热力学第二定律之外，还有「梯级」二字的空间。\n\n调研结束那天拿到优秀个人，但更记得的是井口管道上的温度表。",
+        "en": "Well Moxi X210: its produced water carries roughly 2022 tonnes of standard coal equivalent per year. In Sanjia Town, Anju District, the three-stage chain of power generation, heating and farming closes the loop between the drying centre and the rice park — the first time I felt, viscerally, that beyond the second law of thermodynamics there is room for the word \"cascade\".\n\nWe left with an outstanding-individual award, but what stays with me is the thermometer on the wellhead pipe."
+      },
+      "tags": {
+        "zh": ["地热", "调研", "实践手记"],
+        "en": ["Geothermal", "Field study", "Field notes"]
+      },
+      "images": [
+        {
+          "src": "assets/practice/dire-team.webp",
+          "alt": {
+            "zh": "“青春逐能”实践团在遂宁市安居区粮油现代农业园区",
+            "en": "The practice team at the grain-and-oil modern agriculture park, Anju District, Suining"
+          }
+        }
+      ]
+    }
+  ]
+}

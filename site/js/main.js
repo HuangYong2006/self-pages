@@ -450,6 +450,8 @@ function initCerts() {
     img.className = "cert-thumb";
     img.src = cert.thumb;
     img.alt = certTitle;
+    img.width = 640;
+    img.height = 480;
     img.loading = "lazy";
     img.decoding = "async";
     wrap.appendChild(img);

@@ -263,8 +263,8 @@ code {
 
 .nav-toggle {
   display: none;
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   border: 1px solid var(--line);
   border-radius: 12px;
   background: var(--card);
@@ -1477,6 +1477,7 @@ body { transition: opacity 0.24s ease; }
 @media (max-width: 860px) {
   .nav-toggle { display: flex; order: 3; }
   .nav-lang { order: 2; margin-left: auto; }
+  .nav-lang button, .lang-switch button { min-width: 44px; min-height: 44px; }
   .nav-links {
     position: absolute;
     top: calc(var(--head-h) + 8px);
@@ -1497,7 +1498,7 @@ body { transition: opacity 0.24s ease; }
     transition: opacity 0.22s var(--ease), transform 0.22s var(--ease), visibility 0.22s;
   }
   .nav-links.is-open { opacity: 1; visibility: visible; transform: none; }
-  .nav-links a { padding: 10px 14px; border-radius: 12px; font-size: 15px; }
+  .nav-links a { display: flex; align-items: center; min-height: 44px; padding: 10px 14px; border-radius: 12px; font-size: 15px; }
   .brand-sub { display: none; }
   .mini-link { white-space: normal; max-width: 100%; min-width: 0; text-align: left; }
 

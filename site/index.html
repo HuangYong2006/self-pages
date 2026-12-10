@@ -6,7 +6,7 @@
   <title>黄永 · 个人主页</title>
   <meta name="description" content="黄永，成都理工大学物理学院应用物理学本科生。科研方向为几何相位液晶偏振器件与计算光学（莫尔 PBLC 偏振斯格明子、宽带液晶偏振光栅逆向设计），并开展二维材料第一性原理计算与机器学习辅助的材料性质预测。">
   <meta name="author" content="黄永">
-  <meta name="theme-color" content="#f4f5f7">
+  <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://www.selfpages-hy.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="黄永 · 个人主页">
@@ -23,7 +23,9 @@
   <meta name="twitter:description" content="黄永的个人主页：科研、项目、实践与联系方式。">
   <meta name="twitter:image" content="https://www.selfpages-hy.com/assets/og/og-home.png">
   <link rel="icon" href="/favicon.svg">
+  <link rel="preload" href="assets/fonts/noto-sans-sc-sub.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/editorial.css">
   <script>document.documentElement.classList.add("js");</script>
   <script type="application/ld+json">
   {
@@ -39,7 +41,7 @@
   }
   </script>
 </head>
-<body>
+<body class="ed">
   <a class="skip-link" href="#main" data-i18n="index.1">跳到主要内容</a>
 
   <div class="progress" id="progress" aria-hidden="true"></div>
@@ -72,9 +74,13 @@
 
   <main id="main" class="container">
     <section class="card hero"  data-i18n-aria="index.aria2" aria-label="简介">
-      <div>
-        <h1 data-i18n="index.18">黄永</h1>
-        <div class="hero-rule draw" aria-hidden="true"></div>
+      <p class="ed-eyebrow" aria-hidden="true"><span>Applied Physics</span><span>Chengdu University of Technology</span><span>2024 —</span></p>
+      <div class="ed-hero-text">
+        <div class="ed-name-row">
+          <h1 data-i18n="index.18">黄永</h1>
+          <span class="ed-latin" lang="en" aria-hidden="true">Huang Yong</span>
+        </div>
+        <div class="hero-rule" aria-hidden="true"></div>
         <p class="identity" data-i18n="index.19">
           成都理工大学 · 物理学院<br>
           应用物理学 · 2024 级本科（大三）
@@ -82,14 +88,10 @@
         <p class="about-line" data-i18n="index.20">
           本科阶段聚焦几何相位液晶偏振器件与计算光学：莫尔 PBLC 双层扭转产生偏振斯格明子、宽带多层扭曲液晶偏振光栅的梯度逆向设计；同时开展二维材料第一性原理计算与机器学习辅助带边预测，并完成统计物理数值研究、Android 应用与乡村科普实践。
         </p>
-        <div class="links">
-          <a class="pill-link solid" href="mailto:huangyong@stu.cdut.edu.cn">Email</a>
-          <a class="pill-link" href="https://github.com/HuangYong2006" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a class="pill-link" href="#research" data-i18n="index.21">科研经历</a>
-          <a class="pill-link" href="#projects" data-i18n="index.22">项目与作品</a>
-          <a class="pill-link" href="#practice" data-i18n="index.23">社会实践</a>
-          <a class="pill-link" href="/certs" data-i18n="index.24">证书与获奖</a>
-          <a class="pill-link" href="/notes" data-i18n="index.25">随笔</a>
+        <div class="links ed-links">
+          <a class="ed-link primary" href="mailto:huangyong@stu.cdut.edu.cn">Email <span class="arw" aria-hidden="true">↗</span></a>
+          <a class="ed-link" href="https://github.com/HuangYong2006" target="_blank" rel="noopener noreferrer">GitHub <span class="arw" aria-hidden="true">↗</span></a>
+          <a class="ed-link" href="#research" data-i18n="index.21">科研经历</a>
         </div>
       </div>
 
@@ -118,14 +120,16 @@
       </div>
     </section>
 
-    <section class="card" id="profile" aria-labelledby="profile-title">
+    <section class="card ed-sec" id="profile" aria-labelledby="profile-title">
       <div class="sec-head" data-reveal>
         <div>
+          <span class="sec-num" aria-hidden="true">01</span>
           <span class="sec-kicker">About</span>
           <h2 id="profile-title" data-i18n="index.30">个人信息</h2>
         </div>
         <span class="muted" data-i18n="index.31">2024 级 · 应用物理学</span>
       </div>
+      <div class="sec-body">
 
       <dl class="profile-grid" data-reveal data-delay="60">
         <div class="profile-item">
@@ -160,16 +164,19 @@
         <span class="award-chip" data-tone="amber" data-i18n="index.49">物理学院辅导员助理 <i>2025 – 至今</i></span>
         <span class="award-chip" data-tone="seal" data-i18n="index.50">物理学院学生会执行主席 <i>2026 – 至今</i></span>
       </div>
+      </div>
     </section>
 
-    <section class="card" id="research" aria-labelledby="research-title">
+    <section class="card ed-sec" id="research" aria-labelledby="research-title">
       <div class="sec-head" data-reveal>
         <div>
+          <span class="sec-num" aria-hidden="true">02</span>
           <span class="sec-kicker">Selected Research</span>
           <h2 id="research-title" data-i18n="index.51">科研经历</h2>
         </div>
         <a class="sec-more" href="/research" data-i18n="index.52">全部 8 项 <span class="arw" aria-hidden="true">→</span></a>
       </div>
+      <div class="sec-body">
 
       <article class="pub-card" data-reveal data-delay="60">
         <button class="pub-cover-wrap" type="button" data-lightbox data-group="home"
@@ -251,16 +258,19 @@
           </div>
         </div>
       </article>
+      </div>
     </section>
 
-    <section class="card" id="projects" aria-labelledby="projects-title">
+    <section class="card ed-sec" id="projects" aria-labelledby="projects-title">
       <div class="sec-head" data-reveal>
         <div>
+          <span class="sec-num" aria-hidden="true">03</span>
           <span class="sec-kicker">Selected Projects</span>
           <h2 id="projects-title" data-i18n="index.79">项目与作品</h2>
         </div>
         <a class="sec-more" href="/projects" data-i18n="index.80">全部作品 <span class="arw" aria-hidden="true">→</span></a>
       </div>
+      <div class="sec-body">
 
       <div class="project-grid">
         <article class="project-card" data-reveal data-delay="60">
@@ -329,16 +339,19 @@
           </div>
         </details>
       </div>
+      </div>
     </section>
 
-    <section class="card" id="practice" aria-labelledby="practice-title">
+    <section class="card ed-sec" id="practice" aria-labelledby="practice-title">
       <div class="sec-head" data-reveal>
         <div>
+          <span class="sec-num" aria-hidden="true">04</span>
           <span class="sec-kicker">Social Practice</span>
           <h2 id="practice-title" data-i18n="index.102">社会实践</h2>
         </div>
         <a class="sec-more" href="/practice" data-i18n="index.103">详情与照片 <span class="arw" aria-hidden="true">→</span></a>
       </div>
+      <div class="sec-body">
 
       <article class="practice-card" data-reveal data-delay="60">
         <button class="practice-cover-wrap" type="button" data-lightbox data-group="home"
@@ -390,16 +403,19 @@
           </div>
         </div>
       </article>
+      </div>
     </section>
 
-    <section class="card" id="experience" aria-labelledby="experience-title">
+    <section class="card ed-sec" id="experience" aria-labelledby="experience-title">
       <div class="sec-head" data-reveal>
         <div>
+          <span class="sec-num" aria-hidden="true">05</span>
           <span class="sec-kicker">Education &amp; Service</span>
           <h2 id="experience-title" data-i18n="index.119">经历与获奖</h2>
         </div>
         <a class="sec-more" href="/certs" data-i18n="index.120">证书墙 <span class="arw" aria-hidden="true">→</span></a>
       </div>
+      <div class="sec-body">
 
       <div class="experience-awards-grid">
         <div class="info-panel" data-reveal data-delay="60">
@@ -464,16 +480,19 @@
           </details>
         </div>
       </div>
+      </div>
     </section>
 
-    <section class="card" id="contact" aria-labelledby="contact-title">
+    <section class="card ed-sec" id="contact" aria-labelledby="contact-title">
       <div class="sec-head" data-reveal>
         <div>
+          <span class="sec-num" aria-hidden="true">06</span>
           <span class="sec-kicker">Get in Touch</span>
           <h2 id="contact-title" data-i18n="index.152">欢迎交流</h2>
         </div>
         <a class="sec-more" href="/contact" data-i18n="index.153">联系页 <span class="arw" aria-hidden="true">→</span></a>
       </div>
+      <div class="sec-body">
       <div class="contact-mail" data-reveal data-delay="60">
         <p class="mail-label" data-i18n="index.154">邮箱 / Email</p>
         <div class="mail-row">
@@ -488,6 +507,7 @@
         </div>
         <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
         <p class="contact-hint" data-i18n="index.155">科研合作、竞赛组队或技术交流都可以直接来信，请简要说明事由。</p>
+      </div>
       </div>
     </section>
   </main>

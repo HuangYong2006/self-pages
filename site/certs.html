@@ -59,13 +59,14 @@
 
   <main id="main" class="container">
     <section class="card page-head">
-      <p class="eyebrow" data-reveal>Certificates &amp; Awards</p>
+      <p class="eyebrow" data-reveal>Honours &amp; Awards</p>
       <h1 data-reveal data-delay="60" data-i18n="certs.18">证书与获奖</h1>
       <p class="lead" data-reveal data-delay="140" data-i18n="certs.19">点击卡片可查看大图。证书上的身份证号、证书编号等个人信息已做遮挡处理。</p>
       <div class="page-head-rule draw" data-reveal data-delay="200" aria-hidden="true"></div>
     </section>
 
-    <section class="card">
+    <section class="card" aria-labelledby="certs-list-title">
+      <h2 class="visually-hidden" id="certs-list-title" data-i18n="certs.listTitle">证书列表</h2>
       <div class="cert-toolbar" data-reveal data-delay="240">
         <div class="filters" id="cert-filters" role="toolbar" aria-label="按类别筛选证书"></div>
         <p class="cert-count" id="cert-count" aria-live="polite"></p>
@@ -77,7 +78,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p data-i18n="certs.20">© <span id="year">2026</span> 黄永 · 成都理工大学物理学院</p>
-      <p class="footer-note" data-i18n="certs.21">纯静态页面 · 不收集任何访问数据</p>
+      <p class="footer-note" data-i18n="certs.21">纯静态页面 · 含匿名性能统计</p>
       <button class="to-top" type="button" id="to-top" data-i18n="certs.22">回到顶部<span class="arw" aria-hidden="true">↑</span></button>
     </div>
   </footer>

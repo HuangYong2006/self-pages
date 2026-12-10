@@ -168,9 +168,25 @@ function initReveal() {
       entry.target.classList.add("is-in");
       io.unobserve(entry.target);
     });
-  }, { rootMargin: "0px 0px -6% 0px", threshold: 0.06 });
+  }, { rootMargin: "0px 0px -2% 0px", threshold: 0.01 });
+
+  function revealInView() {
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    els.forEach(function (el) {
+      if (el.classList.contains("is-in")) return;
+      const rect = el.getBoundingClientRect();
+      if (rect.top < vh * 0.98 && rect.bottom > 0) {
+        el.style.setProperty("--d", "0ms");
+        el.classList.add("is-in", "is-now");
+        io.unobserve(el);
+      }
+    });
+  }
 
   els.forEach(function (el) { io.observe(el); });
+  revealInView();
+  window.addEventListener("load", revealInView);
+  window.addEventListener("pageshow", revealInView);
 
   document.addEventListener("hy:lang", function () {
     Array.prototype.forEach.call(document.querySelectorAll("[data-reveal]"), function (el) {
@@ -437,7 +453,6 @@ function initCerts() {
     li.style.setProperty("--i", String(order));
     li.tabIndex = 0;
     li.setAttribute("role", "button");
-    li.setAttribute("aria-label", t.certAria(certTitle));
     li.setAttribute("data-lightbox", "");
     li.setAttribute("data-group", "certs");
     li.setAttribute("data-full", cert.full);
@@ -452,7 +467,8 @@ function initCerts() {
     img.alt = certTitle;
     img.width = 640;
     img.height = 480;
-    img.loading = "lazy";
+    img.loading = order < 6 ? "eager" : "lazy";
+    if (order < 2) img.fetchPriority = "high";
     img.decoding = "async";
     wrap.appendChild(img);
 
@@ -461,7 +477,9 @@ function initCerts() {
 
     const title = document.createElement("h3");
     title.className = "cert-title";
+    title.id = "cert-title-" + order;
     title.textContent = certTitle;
+    li.setAttribute("aria-labelledby", title.id);
 
     const meta = document.createElement("div");
     meta.className = "cert-meta";

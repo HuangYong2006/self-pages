@@ -1,8 +1,9 @@
 /* 全站中英切换：静态文案字典替换 + 动态模块事件同步 */
 (function () {
   const KEY = "hy-lang";
-  const EN = window.HY_EN || {};
-  const PAGES = window.HY_PAGES || {};
+  let EN = window.HY_EN || null;
+  let PAGES = window.HY_PAGES || {};
+  let enLoading = null;
 
   function norm(s) { return String(s).replace(/\s+/g, " ").trim(); }
 
@@ -52,9 +53,11 @@
   const metaDesc = document.querySelector('meta[name="description"]');
   const zhDesc = metaDesc ? metaDesc.getAttribute("content") : null;
 
-  let base = location.pathname.split("/").pop() || "index.html";
-  if (!/\.html?$/.test(base)) base = (base || "index") + ".html";
-  const pageEN = PAGES[base] || null;
+  function pageInfo() {
+    let base = location.pathname.split("/").pop() || "index.html";
+    if (!/\.html?$/.test(base)) base = base + ".html";
+    return PAGES[base] || null;
+  }
 
   let lang = "zh";
   try { lang = localStorage.getItem(KEY) === "en" ? "en" : "zh"; } catch (e) { /* 隐私模式 */ }
@@ -70,8 +73,29 @@
     });
   }
 
+  function loadEN() {
+    if (EN) return Promise.resolve();
+    if (enLoading) return enLoading;
+    enLoading = new Promise(function (resolve, reject) {
+      const script = document.createElement("script");
+      script.src = "/js/i18n-en.js";
+      script.onload = function () {
+        EN = window.HY_EN || {};
+        PAGES = window.HY_PAGES || {};
+        resolve();
+      };
+      script.onerror = function () {
+        enLoading = null;
+        reject(new Error("Failed to load English dictionary"));
+      };
+      document.head.appendChild(script);
+    });
+    return enLoading;
+  }
+
   function apply() {
     if (lang === "en") {
+      if (!EN) return;
       nodes.forEach(function (n) {
         const t = EN[norm(n.zh)];
         if (t != null) n.el.innerHTML = t;
@@ -81,6 +105,7 @@
         if (t != null) n.el.setAttribute(n.a, t);
       });
       document.documentElement.lang = "en";
+      const pageEN = pageInfo();
       if (pageEN) {
         document.title = pageEN.title;
         if (metaDesc) metaDesc.setAttribute("content", pageEN.desc);
@@ -95,13 +120,32 @@
     syncSwitch();
   }
 
+  function notify() {
+    document.dispatchEvent(new CustomEvent("hy:lang", { detail: { lang: lang } }));
+  }
+
   function set(next) {
     next = next === "en" ? "en" : "zh";
-    if (next === lang) return;
+    if (next === lang && (next !== "en" || EN)) return;
     lang = next;
     try { localStorage.setItem(KEY, lang); } catch (e) { /* 忽略 */ }
+    syncSwitch();
+
+    if (lang === "en" && !EN) {
+      loadEN().then(function () {
+        apply();
+        notify();
+      }).catch(function () {
+        lang = "zh";
+        try { localStorage.setItem(KEY, lang); } catch (e) { /* 忽略 */ }
+        apply();
+        notify();
+      });
+      return;
+    }
+
     apply();
-    document.dispatchEvent(new CustomEvent("hy:lang", { detail: { lang: lang } }));
+    notify();
   }
 
   if (switchWrap) {
@@ -118,5 +162,18 @@
     t: function (zh) { return lang === "en" ? (EN[norm(zh)] || zh) : zh; }
   };
 
-  apply();
+  if (lang === "en") {
+    syncSwitch();
+    loadEN().then(function () {
+      apply();
+      notify();
+    }).catch(function () {
+      lang = "zh";
+      try { localStorage.setItem(KEY, lang); } catch (e) { /* 忽略 */ }
+      apply();
+      notify();
+    });
+  } else {
+    apply();
+  }
 })();

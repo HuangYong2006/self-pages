@@ -1458,8 +1458,9 @@ a.contact-row:hover .arw { transform: translateX(3px); }
 .js [data-reveal].is-now { opacity: 1; transform: none; transition: none; }
 .js [data-reveal].draw.is-now { transform: scaleX(1); }
 
-html.is-leaving body { opacity: 0; transition: opacity 0.2s ease; }
-body { transition: opacity 0.24s ease; }
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+}
 
 .arw { display: inline-block; }
 

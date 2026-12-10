@@ -195,30 +195,35 @@ function initReveal() {
   });
 }
 
-/* ---------- 页面切换淡出 ---------- */
-function initPageTransition() {
-  const root = document.documentElement;
-  if (reducedMotion) return;
+/* ---------- 站内链接预取（加速切页） ---------- */
+function initPrefetch() {
+  if (navigator.connection && navigator.connection.saveData) return;
 
-  document.addEventListener("click", function (e) {
-    const link = e.target.closest("a[href]");
+  const seen = Object.create(null);
+
+  function handle(e) {
+    const link = e.target.closest ? e.target.closest("a[href]") : null;
     if (!link) return;
     if (link.target === "_blank" || link.hasAttribute("download")) return;
-    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
 
     const url = new URL(link.href, location.href);
     if (url.origin !== location.origin) return;
-    if (url.pathname === location.pathname && url.hash) return;
     if (url.pathname === location.pathname) return;
 
-    e.preventDefault();
-    root.classList.add("is-leaving");
-    setTimeout(function () { location.href = link.href; }, 210);
-  });
+    const href = url.origin + url.pathname;
+    if (seen[href]) return;
+    seen[href] = true;
 
-  window.addEventListener("pageshow", function () {
-    root.classList.remove("is-leaving");
-  });
+    const tag = document.createElement("link");
+    tag.rel = "prefetch";
+    tag.as = "document";
+    tag.href = href;
+    document.head.appendChild(tag);
+  }
+
+  document.addEventListener("pointerover", handle, { passive: true });
+  document.addEventListener("focusin", handle);
+  document.addEventListener("touchstart", handle, { passive: true });
 }
 
 /* ---------- 移动端导航 ---------- */
@@ -628,12 +633,13 @@ function initLightbox() {
   });
 
   document.addEventListener("keydown", function (e) {
-    if (lightbox.hidden) return;
     const el = e.target.closest ? e.target.closest("[data-lightbox]") : null;
     if (el && (e.key === "Enter" || e.key === " ")) {
       e.preventDefault();
       open(el);
+      return;
     }
+    if (lightbox.hidden) return;
   });
 
   lightbox.addEventListener("click", function (e) {
@@ -697,7 +703,7 @@ function initLightbox() {
   initScrollState();
   initToTop();
   initReveal();
-  initPageTransition();
+  initPrefetch();
 
   function setYear() {
     const y = document.getElementById("year");
